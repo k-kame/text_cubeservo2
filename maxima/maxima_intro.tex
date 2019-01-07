@@ -1,0 +1,253 @@
+\documentclass[leqno]{article}
+
+%% Created with wxMaxima 18.10.1
+
+\setlength{\parskip}{\medskipamount}
+\setlength{\parindent}{0pt}
+\setlength{\topmargin}{-20mm}
+\setlength{\oddsidemargin}{-10mm}
+\setlength{\evensidemargin}{-10mm}
+\setlength{\textwidth}{250mm}
+\setlength{\textheight}{170mm}
+\setlength{\baselineskip}{20mm}
+\usepackage[utf8]{luainputenc}
+\DeclareUnicodeCharacter{00B5}{\ensuremath{\mu}}
+\usepackage{graphicx}
+\usepackage{color}
+\usepackage{amsmath}
+\usepackage{ifthen}
+\newsavebox{\picturebox}
+\newlength{\pictureboxwidth}
+\newlength{\pictureboxheight}
+\newcommand{\includeimage}[1]{
+    \savebox{\picturebox}{\includegraphics{#1}}
+    \settoheight{\pictureboxheight}{\usebox{\picturebox}}
+    \settowidth{\pictureboxwidth}{\usebox{\picturebox}}
+    \ifthenelse{\lengthtest{\pictureboxwidth > .95\linewidth}}
+    {
+        \includegraphics[width=.95\linewidth,height=.80\textheight,keepaspectratio]{#1}
+    }
+    {
+        \ifthenelse{\lengthtest{\pictureboxheight>.80\textheight}}
+        {
+            \includegraphics[width=.95\linewidth,height=.80\textheight,keepaspectratio]{#1}
+            
+        }
+        {
+            \includegraphics{#1}
+        }
+    }
+}
+\newlength{\thislabelwidth}
+\DeclareMathOperator{\abs}{abs}
+\usepackage{animate} % This package is required because the wxMaxima configuration option
+                      % "Export animations to TeX" was enabled when this file was generated.
+
+\definecolor{labelcolor}{RGB}{100,0,0}
+
+\begin{document}
+
+\pagebreak{}
+{\Huge {\sc MAXIMAでできる事
+
+}}
+\setcounter{section}{0}
+\setcounter{subsection}{0}
+\setcounter{figure}{0}
+
+関数の定義
+
+
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+(\% i1) 
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+f(t) := x(t)\^{}2 + 2*x(t) + 1;
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o1} 
+\operatorname{f}(t):={{\operatorname{x}(t)}^{2}}+2 \operatorname{x}(t)+1\mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+(\% i2)
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+g(t) := (x(t)+y(t)) * (3*x(t)\^{}2+2*x(t)+y(t));
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o2} 
+\operatorname{g}(t):=\left( \operatorname{x}(t)+\operatorname{y}(t)\right) \, \left( 3 {{\operatorname{x}(t)}^{2}}+2 \operatorname{x}(t)+\operatorname{y}(t)\right) \mbox{}
+\]
+%%%%%%%%%%%%%%%
+式の操作：因数分解
+
+
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+(\% i3)
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+factor(f(t));
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o3} 
+{{\left( \operatorname{x}(t)+1\right) }^{2}}\mbox{}
+\]
+%%%%%%%%%%%%%%%
+式の操作：多項式の展開
+
+
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+(\% i4)
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+expand(g(t));
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o4} 
+{{\operatorname{y}(t)}^{2}}+3 {{\operatorname{x}(t)}^{2}} \operatorname{y}(t)+3 \operatorname{x}(t) \operatorname{y}(t)+3 {{\operatorname{x}(t)}^{3}}+2 {{\operatorname{x}(t)}^{2}}\mbox{}
+\]
+%%%%%%%%%%%%%%%
+微分・偏微分
+
+
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+(\% i5)
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+diff(x(t), x);
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o5} 
+\frac{d}{d x} \operatorname{x}(t)\mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+(\% i6)
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+expand(diff(f(t), t, 1)); /* 一階 */
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o6} 
+2 \operatorname{x}(t) \left( \frac{d}{d t} \operatorname{x}(t)\right) +2 \left( \frac{d}{d t} \operatorname{x}(t)\right) \mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+(\% i7)
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+diff(f(t), t, 2); /* 二階 */
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o7} 
+2 \operatorname{x}(t) \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{x}(t)\right) +2 \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{x}(t)\right) +2 {{\left( \frac{d}{d t} \operatorname{x}(t)\right) }^{2}}\mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+(\% i8)
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+expand(diff(g(t), x(t))); /* 偏微分\ensuremath{\partial}g(t) /\ensuremath{\partial}x(t) */
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o8} 
+6 \operatorname{x}(t) \operatorname{y}(t)+3 \operatorname{y}(t)+9 {{\operatorname{x}(t)}^{2}}+4 \operatorname{x}(t)\mbox{}
+\]
+%%%%%%%%%%%%%%%
+マス・ばね・ダンパーモデルの定義と解
+
+
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+(\% i9)
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+MSD : m*diff(x(t), t, 2) + c*diff(x(t), t, 1) + k*x(t) = u(t);
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{MSD}
+m\, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{x}(t)\right) +c\, \left( \frac{d}{d t} \operatorname{x}(t)\right) +k \operatorname{x}(t)=\operatorname{u}(t)\mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+(\% i10)
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+ratexpand(solve(MSD, diff(x(t), t, 2)));
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o10} 
+[\frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{x}(t)=-\frac{c\, \left( \frac{d}{d t} \operatorname{x}(t)\right) }{m}-\frac{k \operatorname{x}(t)}{m}+\frac{\operatorname{u}(t)}{m}]\mbox{}
+\]
+%%%%%%%%%%%%%%%
+\end{document}

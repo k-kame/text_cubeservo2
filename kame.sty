@@ -1,0 +1,62 @@
+%%
+%% This is file `kame.sty',
+%% generated with the docstrip utility.
+%%
+%% The original source files were:
+%%
+%% kame.dtx  (with options: `package')
+%% 
+%% IMPORTANT NOTICE:
+%% 
+%% For the copyright see the source file.
+%% 
+%% Any modified versions of this file must be renamed
+%% with new filenames distinct from kame.sty.
+%% 
+%% For distribution of the original source see the terms
+%% for copying and modification in the file kame.dtx.
+%% 
+%% This generated file may be distributed as long as the
+%% original source files, as listed above, are part of the
+%% same distribution. (The sources need not necessarily be
+%% in the same archive or directory.)
+\NeedsTeXFormat{pLaTeX2e}
+\ProvidesPackage{kame}[2004/11/13 v0.1 test version]
+\newcommand{\T}{{\rm T}}
+\newcommand{\size}[1]{\in {\bf R}^{#1}}
+\newcommand{\ct}{\vspace*{0.2ex}\cr\vspace*{0.2ex}}
+\newcommand{\iproduct}[2]{\langle #1 , #2 \rangle}
+\newcommand{\rspan}[1]{\mbox{span}_{\mbox{\scriptsize row}}\{#1\}}
+\newcommand{\cspan}[1]{\mbox{span}_{\mbox{\scriptsize col}}\{#1\}}
+\newcommand{\rank}[1]{\mbox{rank}\{#1\}}
+
+\def\eqnarray{%
+   \stepcounter{equation}%
+   \def\@currentlabel{\p@equation\theequation}%
+   \global\@eqnswtrue
+   \m@th
+   \global\@eqcnt\z@
+   \tabskip\@centering
+   \let\\\@eqncr
+   $$\everycr{}\halign to\displaywidth\bgroup
+       \hskip\@centering$\displaystyle\tabskip\z@skip{##}$\@eqnsel
+      &\global\@eqcnt\@ne \hfil$\displaystyle{{}##{}}$\hfil
+      &\global\@eqcnt\tw@ $\displaystyle{##}$\hfil\tabskip\@centering
+      &\global\@eqcnt\thr@@ \hb@xt@\z@\bgroup\hss##\egroup
+         \tabskip\z@skip
+      \cr}
+\font\bi = cmmib10 scaled\magstep{0}
+\long\def\@makecaption#1#2{{\small
+  \advance\leftskip1cm
+  \advance\rightskip1cm
+  \sbox\@tempboxa{#1: #2}%
+  \ifdim \wd\@tempboxa >\hsize
+    #1: #2\par
+  \else
+    \global \@minipagefalse
+    \hb@xt@\hsize{\hfil\box\@tempboxa\hfil}%
+  \fi
+  }}
+\endinput
+%%
+%% End of file `kame.sty'.

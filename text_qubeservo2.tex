@@ -1,0 +1,166 @@
+%%%　QubeServo2を使った自動制御・ロボット工学授業用コンテンツ
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[a4paper, landscape]{jarticle}
+ % スライド用設定（divoutではmenuのpaper->landscapeにする）
+\setlength{\topmargin}{-20mm}
+\setlength{\oddsidemargin}{-10mm}
+\setlength{\evensidemargin}{-10mm}
+\setlength{\textheight}{170mm}
+\setlength{\baselineskip}{20mm}
+\setlength{\textwidth}{250mm}
+
+\usepackage{makeidx}  % 索引作成のため
+\usepackage{graphicx} % eps 形式の図版取り込みのめた
+\usepackage{float}    % フロートのオプションに 'H' を使用するため
+\usepackage{mathchm2}
+\usepackage{verbatim} % comment 環境を使用するため
+% 以下3行で\section \subsection環境内の文字を変更する
+\usepackage{titlesec}
+\titleformat*{\section}{\huge\bfseries}
+\titleformat*{\subsection}{\huge\bfseries}
+\titleformat*{\subsubsection}{\huge\bfseries}
+% 以下2行で全体の改行幅を調整
+\usepackage{setspace}
+\setstretch{1.2}
+
+\makeindex\newpage
+%%%==================================================
+%%%==================================================
+%%%==================================================
+\newtheorem{example}{Example}[section]                 % 例
+\newtheorem{define}{定義}[section]                     % 定義
+%
+\newcommand{\dfrac}[2]{\displaystyle\frac{#1}{#2}}     % 
+\newcommand{\LA}{\mathcal{L}}                          % Laplace Trans.
+\newcommand{\LAI}{\mathcal{L}^{-1}}                    % Laplace inverce Trans.
+\newcommand{\FU}{\mathcal{F}}                          % Fourier Trans.
+%
+\newcommand{\topic}[1]{\noindent\underline{{\bf #1}}：} % 小トピック
+\newcommand{\cmt}[1]{\noindent【#1】}                  % 小トピック
+\newcommand{\note}[2]{\begin{description}\item[#1] #2 \end{description}}
+%
+\newcommand{\T}{{\rm T}}
+\newcommand{\sep}[0]{\begin{center}------------------------------------------------------------------------\end{center}}
+%
+\newcommand{\size}[1]{\in {\bf R}^{#1}}
+\newcommand{\ct}{\vspace*{0.2ex}\cr\vspace*{0.2ex}}
+\newcommand{\iproduct}[2]{\langle #1 , #2 \rangle}
+\newcommand{\rspan}[1]{\mbox{span}_{\mbox{\scriptsize row}}\{#1\}}
+
+\newcommand{\cspan}[1]{\mbox{span}_{\mbox{\scriptsize col}}\{#1\}}
+\newcommand{\rank}[1]{\mbox{rank}\{#1\}}
+%%%==================================================
+%%%==================================================
+\usepackage{color}	% required for `\textcolor' (yatex added)
+\begin{document}
+\huge % スライド用
+\tableofcontents\newpage
+%%%================================================== 
+%\input{note}\newpage
+%%%--------------------------------------------------
+\section{クレーンの種類（クレーン／移動式クレーン）}
+%%%--------------------------------------------------
+\begin{center}
+ \begin{tabular}{cc}
+  天井クレーン &  ジブクレーン\\
+  \includegraphics[height=65mm]{crane_celling.eps}
+  &
+  \includegraphics[height=65mm]{crane_jib.eps}
+  \\
+  橋形クレーン & アンローダ\\
+  \includegraphics[height=65mm]{crane_bridge.eps}
+  &
+  \includegraphics[height=65mm]{crane_unloader.eps}
+ \end{tabular}
+\end{center}
+
+\newpage
+
+\begin{center}
+ \begin{tabular}{cc}
+  トラッククレーン & クローラークレーン\\
+  \includegraphics[height=65mm]{crane_truck.eps}
+  &
+  \includegraphics[height=65mm]{crane_crawler.eps}
+  \\
+  浮きクレーン & \\
+  \includegraphics[height=65mm]{crane_floating.eps}
+  &
+ \end{tabular}
+\end{center}
+
+ \begin{flushright}
+  （社）日本クレーン協会HPより転載 
+ \end{flushright}
+
+\newpage
+
+\topic{クレーン動画}
+\begin{itemize}
+ \item ガントリークレーン：NHK youtubeページより
+ \item 新国立競技場クレーン作業（side view）
+ \item クレーン作業（camera view）
+
+\end{itemize}
+
+%%%--------------------------------------------------
+\section{クレーンのモデル化}
+%%%--------------------------------------------------
+\begin{center}
+ \begin{tabular}{cc}
+  台車型倒立振子 & 古田式倒立振子
+  \\
+  \includegraphics[height=70mm]{pendulum_h.eps}\hspace*{30mm}
+  &
+      \includegraphics[height=70mm]{pendulum_r.eps}
+ \end{tabular}
+\end{center}
+
+%%%--------------------------------------------------
+\newpage\section{台車式倒立振子のモデル化}
+%%%--------------------------------------------------
+\begin{center}
+ \includegraphics[height=70mm]{pendulum_h.eps}
+\end{center}
+
+%%%--------------------------------------------------
+\newpage\section{台車式倒立振子のモデル化}
+%%%--------------------------------------------------
+\begin{center}
+ \includegraphics[height=160mm]{pendulum_fulutamodel.eps}
+\end{center}
+
+%%%--------------------------------------------------
+\newpage\section{MAXIMA概要}
+%%%--------------------------------------------------
+
+「数値計算」と「コンピューター代数」
+\begin{description}
+ \item[数値計算：] 式に数値を入れて，解を数値として得る
+  \begin{eqnarray*}
+   \frac{dx(t)}{dt} &=& a x(t) \rightarrow dx(t) = a*x(t)*dt,\,\, x(t+dt) = x(t)+ dx(x)
+  \end{eqnarray*}	    
+	    
+  \begin{center}
+   \begin{tabular}{|c|c|c|c|c|}
+    \hline 
+    dt    & 0 & 0.1 & 0.2  & ... \\ \hline 
+    dx(t) & 0 & 0.2 & 0.24 & ... \\ \hline
+    x(t)  & 1 & 0.2 & 1.44 & ... \\ \hline
+   \end{tabular}
+  \end{center}
+
+ \item[コンピューター代数：] 式（微分方程式，連立方程式）を解析的に解く，整理する
+  \begin{eqnarray*}
+   \frac{dx(t)}{dt} &=& a x(t) \rightarrow x(t) = \exp \{at\}
+  \end{eqnarray*}
+  「数式処理」，「記号計算」ともいう．
+
+   実装系としてはMAXIMA（無料）,Mathematica, MAPLE（有料）が有名
+
+\end{description}
+
+
+
+%%%================================================== 
+\end{document}

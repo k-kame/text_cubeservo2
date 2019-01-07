@@ -1,0 +1,651 @@
+\documentclass[leqno]{article}
+
+%% Created with wxMaxima 18.10.1
+
+\setlength{\parskip}{\medskipamount}
+\setlength{\parindent}{0pt}
+\setlength{\topmargin}{-20mm}
+\setlength{\oddsidemargin}{-10mm}
+\setlength{\evensidemargin}{-10mm}
+\setlength{\textwidth}{250mm}
+\setlength{\textheight}{170mm}
+\usepackage[utf8]{luainputenc}
+\DeclareUnicodeCharacter{00B5}{\ensuremath{\mu}}
+\usepackage{graphicx}
+\usepackage{color}
+\usepackage{amsmath}
+\usepackage{ifthen}
+\newsavebox{\picturebox}
+\newlength{\pictureboxwidth}
+\newlength{\pictureboxheight}
+\newcommand{\includeimage}[1]{
+    \savebox{\picturebox}{\includegraphics{#1}}
+    \settoheight{\pictureboxheight}{\usebox{\picturebox}}
+    \settowidth{\pictureboxwidth}{\usebox{\picturebox}}
+    \ifthenelse{\lengthtest{\pictureboxwidth > .95\linewidth}}
+    {
+        \includegraphics[width=.95\linewidth,height=.80\textheight,keepaspectratio]{#1}
+    }
+    {
+        \ifthenelse{\lengthtest{\pictureboxheight>.80\textheight}}
+        {
+            \includegraphics[width=.95\linewidth,height=.80\textheight,keepaspectratio]{#1}
+            
+        }
+        {
+            \includegraphics{#1}
+        }
+    }
+}
+\newlength{\thislabelwidth}
+\DeclareMathOperator{\abs}{abs}
+\usepackage{animate} % This package is required because the wxMaxima configuration option
+                      % "Export animations to TeX" was enabled when this file was generated.
+
+\definecolor{labelcolor}{RGB}{100,0,0}
+
+\begin{document}
+
+\pagebreak{}
+{\Huge {\sc 回転型倒立振子のラグランジュ法によるモデル化
+
+}}
+\setcounter{section}{0}
+\setcounter{subsection}{0}
+\setcounter{figure}{0}
+
+アームのエネルギー（運動，位置，散逸）
+
+
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+Ja = 4/3*ma*La\^{}2; /* アーム重心の回転軸周りの慣性モーメント */
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \mbox{Warning: Cannot change maxima's working directory to the dir of the worksheet:}\mbox{}\]
+
+\[\tag{\% o1} 
+\mathit{Ja}=\frac{4 {{\mathit{La}}^{2}}\, \mathit{ma}}{3}\mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+Ta(t) := 1/2*Ja*diff(\ensuremath{\theta}(t), t)\^{}2; /* 運動エネルギー */
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o2} 
+\operatorname{Ta}(t):=\frac{1}{2}\, \mathit{Ja}\, {{\left( \frac{d}{d t} \operatorname{\theta }(t)\right) }^{2}}\mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+Ua(t) := 0; /* 位置エネルギー */
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o3} 
+\operatorname{Ua}(t):=0\mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+Fa(t):= 1/2*Ca*diff(\ensuremath{\theta}(t), t)\^{}2; /* 散逸エネルギー */
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o4} 
+\operatorname{Fa}(t):=\frac{1}{2}\, \mathit{Ca}\, {{\left( \frac{d}{d t} \operatorname{\theta }(t)\right) }^{2}}\mbox{}
+\]
+%%%%%%%%%%%%%%%
+振子のエネルギー（運動，位置，散逸）
+
+
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+Jp = 4/3*mp*Lp\^{}2; /* 振子重心の回転軸周りの慣性モーメント */
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o5} 
+\mathit{Jp}=\frac{4 {{\mathit{Lp}}^{2}}\, \mathit{mp}}{3}\mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+xp(t) := La*cos(\ensuremath{\theta}(t)) - Lp*sin(\ensuremath{\phi}(t))*sin(\ensuremath{\theta}(t)); /* 重心のx座標 */
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o6} 
+\operatorname{xp}(t):=\mathit{La} \cos{\left( \operatorname{\theta }(t)\right) }-\mathit{Lp} \sin{\left( \operatorname{\phi }(t)\right) } \sin{\left( \operatorname{\theta }(t)\right) }\mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+yp(t) := La*sin(\ensuremath{\theta}(t)) + Lp*sin(\ensuremath{\phi}(t))*cos(\ensuremath{\theta}(t)); /* 重心のy座標 */
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o7} 
+\operatorname{yp}(t):=\mathit{La} \sin{\left( \operatorname{\theta }(t)\right) }+\mathit{Lp} \sin{\left( \operatorname{\phi }(t)\right) } \cos{\left( \operatorname{\theta }(t)\right) }\mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+zp(t) := -Lp*cos(\ensuremath{\phi}(t)); /* 重心のz座標 */
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o8} 
+\operatorname{zp}(t):=\left( -\mathit{Lp}\right)  \cos{\left( \operatorname{\phi }(t)\right) }\mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+Tp(t) := 1/2*Jp*diff(\ensuremath{\phi}(t), t)\^{}2 + 1/2*mp*( diff(xp(t), t)\^{}2 + diff(yp(t), t)\^{}2 + diff(zp(t), t)\^{}2 )  ; /* 運動エネルギー */
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o9} 
+\operatorname{Tp}(t):=\frac{1}{2}\, \mathit{Jp}\, {{\left( \frac{d}{d t} \operatorname{\phi }(t)\right) }^{2}}+\frac{1}{2}\, \mathit{mp}\, \left( {{\left( \frac{d}{d t} \operatorname{xp}(t)\right) }^{2}}+{{\left( \frac{d}{d t} \operatorname{yp}(t)\right) }^{2}}+{{\left( \frac{d}{d t} \operatorname{zp}(t)\right) }^{2}}\right) \mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+Up(t) := -mp*g*Lp*cos(\ensuremath{\phi}(t)); /* 位置エネルギー */
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o10} 
+\operatorname{Up}(t):=\left( -\mathit{mp}\right)  g\, \mathit{Lp} \cos{\left( \operatorname{\phi }(t)\right) }\mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+Fp(t) := 1/2*Cp*diff(\ensuremath{\phi}(t), t)\^{}2; /* 散逸エネルギー */
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o11} 
+\operatorname{Fp}(t):=\frac{1}{2}\, \mathit{Cp}\, {{\left( \frac{d}{d t} \operatorname{\phi }(t)\right) }^{2}}\mbox{}
+\]
+%%%%%%%%%%%%%%%
+系全体のエネルギー（運動，位置，散逸）
+
+
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+T(t) := Ta(t) + Tp(t);
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o12} 
+\operatorname{T}(t):=\operatorname{Ta}(t)+\operatorname{Tp}(t)\mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+U(t) := Ua(t)+ Up(t);
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o13} 
+\operatorname{U}(t):=\operatorname{Ua}(t)+\operatorname{Up}(t)\mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+F(t) := Fa(t) + Fp(t);
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o14} 
+\operatorname{F}(t):=\operatorname{Fa}(t)+\operatorname{Fp}(t)\mbox{}
+\]
+%%%%%%%%%%%%%%%
+ラグランジュ関数
+
+
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+L(t) := T(t) - U(t);
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o15} 
+\operatorname{L}(t):=\operatorname{T}(t)-\operatorname{U}(t)\mbox{}
+\]
+%%%%%%%%%%%%%%%
+ラグランジュ方程式（１）
+
+
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+0 = ratexpand(trigsimp( diff( diff( L(t), diff(\ensuremath{\phi}(t),t) ), t ) - diff( L(t), \ensuremath{\phi}(t) ) + diff( F(t), diff( \ensuremath{\phi}(t), t ) )));
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o16} 
+0={{\mathit{Lp}}^{2}}\, \mathit{mp}\, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\phi }(t)\right) +\mathit{Jp}\, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\phi }(t)\right) +\mathit{Cp}\, \left( \frac{d}{d t} \operatorname{\phi }(t)\right) -{{\mathit{Lp}}^{2}}\, \mathit{mp}\, {{\left( \frac{d}{d t} \operatorname{\theta }(t)\right) }^{2}} \cos{\left( \operatorname{\phi }(t)\right) } \sin{\left( \operatorname{\phi }(t)\right) }+\mathit{Lp} g\, \mathit{mp} \sin{\left( \operatorname{\phi }(t)\right) }+\mathit{La}\, \mathit{Lp}\, \mathit{mp}\, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\theta }(t)\right)  \cos{\left( \operatorname{\phi }(t)\right) }\mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+\ensuremath{\tau}(t) =  ratexpand( trigsimp( diff( diff( L(t), diff(\ensuremath{\theta}(t),t) ), t ) - diff( L(t), \ensuremath{\theta}(t) ) + diff( F(t), diff( \ensuremath{\theta}(t), t ) )));
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o17} 
+\operatorname{\tau }(t)=\mathit{La}\, \mathit{Lp}\, \mathit{mp} \cos{\left( \operatorname{\phi }(t)\right) } \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\phi }(t)\right) -\mathit{La}\, \mathit{Lp}\, \mathit{mp} \sin{\left( \operatorname{\phi }(t)\right) } {{\left( \frac{d}{d t} \operatorname{\phi }(t)\right) }^{2}}+2 {{\mathit{Lp}}^{2}}\, \mathit{mp}\, \left( \frac{d}{d t} \operatorname{\theta }(t)\right)  \cos{\left( \operatorname{\phi }(t)\right) } \sin{\left( \operatorname{\phi }(t)\right) } \left( \frac{d}{d t} \operatorname{\phi }(t)\right) +{{\mathit{Lp}}^{2}}\, \mathit{mp}\, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\theta }(t)\right) \, {{\sin{\left( \operatorname{\phi }(t)\right) }}^{2}}+{{\mathit{La}}^{2}}\, \mathit{mp}\, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\theta }(t)\right) +\mathit{Ja}\, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\theta }(t)\right) +\mathit{Ca}\, \left( \frac{d}{d t} \operatorname{\theta }(t)\right) \mbox{}
+\]
+%%%%%%%%%%%%%%%
+ラグランジュ方程式（２）
+
+
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+0 = ratexpand(trigsimp( diff( diff( T(t), diff(\ensuremath{\phi}(t),t) ), t ) - diff( T(t), \ensuremath{\phi}(t) ) + diff( U(t), \ensuremath{\phi}(t) ) + diff( F(t), diff( \ensuremath{\phi}(t), t ) )));
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o18} 
+0={{\mathit{Lp}}^{2}}\, \mathit{mp}\, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\phi }(t)\right) +\mathit{Jp}\, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\phi }(t)\right) +\mathit{Cp}\, \left( \frac{d}{d t} \operatorname{\phi }(t)\right) -{{\mathit{Lp}}^{2}}\, \mathit{mp}\, {{\left( \frac{d}{d t} \operatorname{\theta }(t)\right) }^{2}} \cos{\left( \operatorname{\phi }(t)\right) } \sin{\left( \operatorname{\phi }(t)\right) }+\mathit{Lp} g\, \mathit{mp} \sin{\left( \operatorname{\phi }(t)\right) }+\mathit{La}\, \mathit{Lp}\, \mathit{mp}\, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\theta }(t)\right)  \cos{\left( \operatorname{\phi }(t)\right) }\mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+\ensuremath{\tau}(t) =  ratexpand( trigsimp( diff( diff( T(t), diff(\ensuremath{\theta}(t),t) ), t ) - diff( T(t), \ensuremath{\theta}(t) ) + diff(U(t), \ensuremath{\theta}(t)) + diff( F(t), diff( \ensuremath{\theta}(t), t ) )));
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o19} 
+\operatorname{\tau }(t)=\mathit{La}\, \mathit{Lp}\, \mathit{mp} \cos{\left( \operatorname{\phi }(t)\right) } \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\phi }(t)\right) -\mathit{La}\, \mathit{Lp}\, \mathit{mp} \sin{\left( \operatorname{\phi }(t)\right) } {{\left( \frac{d}{d t} \operatorname{\phi }(t)\right) }^{2}}+2 {{\mathit{Lp}}^{2}}\, \mathit{mp}\, \left( \frac{d}{d t} \operatorname{\theta }(t)\right)  \cos{\left( \operatorname{\phi }(t)\right) } \sin{\left( \operatorname{\phi }(t)\right) } \left( \frac{d}{d t} \operatorname{\phi }(t)\right) +{{\mathit{Lp}}^{2}}\, \mathit{mp}\, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\theta }(t)\right) \, {{\sin{\left( \operatorname{\phi }(t)\right) }}^{2}}+{{\mathit{La}}^{2}}\, \mathit{mp}\, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\theta }(t)\right) +\mathit{Ja}\, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\theta }(t)\right) +\mathit{Ca}\, \left( \frac{d}{d t} \operatorname{\theta }(t)\right) \mbox{}
+\]
+%%%%%%%%%%%%%%%
+記号の置きかえ（P1:=Ja + mp*La\^{}2, P2:=,Lp\^{}2*mp P3:=mp*La*Lp, P4:=mp*Lp, P5:=Jp）
+
+
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+ratsubst(P1, Ja + mp*La\^{}2, \%o18)\$ ratsubst(P2, Lp\^{}2*mp, \%)\$ ratsubst(P3, mp*La*Lp, \%)\$ ratsubst(P4, mp*Lp, \%)\$ ratsubst(P5, Jp, \%) ;
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o24} 
+0=\left( \mathit{P5}+\mathit{P2}\right) \, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\phi }(t)\right) +\mathit{Cp}\, \left( \frac{d}{d t} \operatorname{\phi }(t)\right) +\left( \mathit{P4} g-\mathit{P2}\, {{\left( \frac{d}{d t} \operatorname{\theta }(t)\right) }^{2}} \cos{\left( \operatorname{\phi }(t)\right) }\right)  \sin{\left( \operatorname{\phi }(t)\right) }+\mathit{P3}\, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\theta }(t)\right)  \cos{\left( \operatorname{\phi }(t)\right) }\mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+ratsubst(P1, Ja + mp*La\^{}2, \%o19)\$ ratsubst(P2, Lp\^{}2*mp, \%)\$ ratsubst(P3, mp*La*Lp, \%)\$ ratsubst(P4, mp*Lp, \%)\$ ratsubst(P5, Jp, \%) ;
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o29} 
+\operatorname{\tau }(t)=\mathit{P3} \cos{\left( \operatorname{\phi }(t)\right) } \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\phi }(t)\right) -\mathit{P3} \sin{\left( \operatorname{\phi }(t)\right) } {{\left( \frac{d}{d t} \operatorname{\phi }(t)\right) }^{2}}+2 \mathit{P2}\, \left( \frac{d}{d t} \operatorname{\theta }(t)\right)  \cos{\left( \operatorname{\phi }(t)\right) } \sin{\left( \operatorname{\phi }(t)\right) } \left( \frac{d}{d t} \operatorname{\phi }(t)\right) +\mathit{P2}\, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\theta }(t)\right) \, {{\sin{\left( \operatorname{\phi }(t)\right) }}^{2}}+\mathit{P1}\, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\theta }(t)\right) +\mathit{Ca}\, \left( \frac{d}{d t} \operatorname{\theta }(t)\right) \mbox{}
+\]
+%%%%%%%%%%%%%%%
+状態量の記号の置き換え（sin\ensuremath{\phi}(t):=sin\ensuremath{\phi}, cos\ensuremath{\phi}(t):=cos\ensuremath{\phi}, x1:=\ensuremath{\theta}, x2:=\ensuremath{\backslash}dot{\ensuremath{\theta}}, x3:=\ensuremath{\phi}, x4:=\ensuremath{\backslash}dot{\ensuremath{\phi}}）, 摩擦項無視
+
+
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+ratsubst(cos\ensuremath{\phi}, cos(\ensuremath{\phi}(t)), \%o24)\$ ratsubst(sin\ensuremath{\phi}, sin(\ensuremath{\phi}(t)), \%)\$ ratsubst(0, Ca, \%)\$ ratsubst(0, Cp, \%);
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o33} 
+0=\left( \mathit{P5}+\mathit{P2}\right) \, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\phi }(t)\right) +\mathit{P3}\, \mathit{cos\phi }\, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\theta }(t)\right) -\mathit{P2}\, \mathit{cos\phi }\, \mathit{sin\phi }\, {{\left( \frac{d}{d t} \operatorname{\theta }(t)\right) }^{2}}+\mathit{P4} g\, \mathit{sin\phi }\mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+ratsubst(cos\ensuremath{\phi}, cos(\ensuremath{\phi}(t)), \%o29)\$ ratsubst(sin\ensuremath{\phi}, sin(\ensuremath{\phi}(t)), \%)\$ ratsubst(0, Ca, \%)\$ ratsubst(0, Cp, \%);
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o37} 
+\operatorname{\tau }(t)=\mathit{P3}\, \mathit{cos\phi }\, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\phi }(t)\right) -\mathit{P3}\, \mathit{sin\phi }\, {{\left( \frac{d}{d t} \operatorname{\phi }(t)\right) }^{2}}+2 \mathit{P2}\, \mathit{cos\phi }\, \mathit{sin\phi }\, \left( \frac{d}{d t} \operatorname{\theta }(t)\right) \, \left( \frac{d}{d t} \operatorname{\phi }(t)\right) +\left( \mathit{P2}\, {{\mathit{sin\phi }}^{2}}+\mathit{P1}\right) \, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{\theta }(t)\right) \mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+\pagebreak{}
+{\Huge {\sc 線形化と状態空間表現
+
+}}
+\setcounter{section}{0}
+\setcounter{subsection}{0}
+\setcounter{figure}{0}
+
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+ratsubst(diff(x2(t), t), diff(\ensuremath{\theta}(t), t, 2), \%o33)\$ ratsubst(x2(t), diff(\ensuremath{\theta}(t), t), \%)\$ ratsubst(x1(t),  \ensuremath{\theta}(t), \%)\$;
+
+
+\end{minipage}
+
+\noindent%
+
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+ratsubst(diff(x4(t), t), diff(\ensuremath{\phi}(t), t, 2), \%     )\$ ratsubst(x4(t), diff(\ensuremath{\phi}(t), t), \%)\$ ratsubst(x3(t),  \ensuremath{\phi}(t), \%);
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o43} 
+0=\left( \mathit{P5}+\mathit{P2}\right) \, \left( \frac{d}{d t} \operatorname{x4}(t)\right) +\mathit{P3}\, \mathit{cos\phi }\, \left( \frac{d}{d t} \operatorname{x2}(t)\right) -\mathit{P2}\, \mathit{cos\phi }\, \mathit{sin\phi }\, {{\operatorname{x2}(t)}^{2}}+\mathit{P4} g\, \mathit{sin\phi }\mbox{}
+\]
+%%%%%%%%%%%%%%%
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+ratsubst(diff(x2(t), t), diff(\ensuremath{\theta}(t), t, 2), \%o37)\$ ratsubst(x2(t), diff(\ensuremath{\theta}(t), t), \%)\$ ratsubst(x1(t),  \ensuremath{\theta}(t), \%)\$;
+
+
+\end{minipage}
+
+\noindent%
+
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+ratsubst(diff(x4(t), t), diff(\ensuremath{\phi}(t), t, 2), \%     )\$ ratsubst(x4(t), diff(\ensuremath{\phi}(t), t), \%)\$ ratsubst(x3(t),  \ensuremath{\phi}(t), \%);
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o49} 
+\operatorname{\tau }(t)=\mathit{P3}\, \mathit{cos\phi }\, \left( \frac{d}{d t} \operatorname{x4}(t)\right) +\left( \mathit{P2}\, {{\mathit{sin\phi }}^{2}}+\mathit{P1}\right) \, \left( \frac{d}{d t} \operatorname{x2}(t)\right) -\mathit{P3}\, \mathit{sin\phi }\, {{\operatorname{x4}(t)}^{2}}+2 \mathit{P2}\, \mathit{cos\phi }\, \mathit{sin\phi } \operatorname{x2}(t) \operatorname{x4}(t)\mbox{}
+\]
+%%%%%%%%%%%%%%%
+連立方程式を\ensuremath{\backslash}ddot{\ensuremath{\theta}}(t)=\ensuremath{\backslash}dot{x2}(t)と\ensuremath{\backslash}ddot{\ensuremath{\phi}}(t)=\ensuremath{\backslash}dot{x4}(t)について解く
+
+
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+solve( [\%o43,  \%o49], [diff(x2(t), t), diff(x4(t), t) ])\$;
+
+
+\end{minipage}
+
+\noindent%
+
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+ratexpand(\%)\$; /* 式を項に分解・約分して見やすくする */
+
+
+\end{minipage}
+
+\noindent%
+
+定数の置き換え（ d = P2*P5*sin\ensuremath{\phi}\^{}2+P2\^{}2*sin\ensuremath{\phi}\^{}2-P3\^{}2*cos\ensuremath{\phi}\^{}2+P1*P5+P1*P2 ）
+
+
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+F:ratsubst(d, P2*P5*sin\ensuremath{\phi}\^{}2+P2\^{}2*sin\ensuremath{\phi}\^{}2-P3\^{}2*cos\ensuremath{\phi}\^{}2+P1*P5+P1*P2, \%);
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{F}
+[[\frac{d}{d t} \operatorname{x2}(t)=\frac{\left( \mathit{P5}+\mathit{P2}\right)  \operatorname{\tau }(t)+\left( \mathit{P3}\, \mathit{P5}+\mathit{P2}\, \mathit{P3}\right) \, \mathit{sin\phi }\, {{\operatorname{x4}(t)}^{2}}+\left( -2 \mathit{P2}\, \mathit{P5}-2 {{\mathit{P2}}^{2}}\right) \, \mathit{cos\phi }\, \mathit{sin\phi } \operatorname{x2}(t) \operatorname{x4}(t)-\mathit{P2}\, \mathit{P3}\, {{\mathit{cos\phi }}^{2}}\, \mathit{sin\phi }\, {{\operatorname{x2}(t)}^{2}}+\mathit{P3}\, \mathit{P4}\, \mathit{cos\phi } g\, \mathit{sin\phi }}{d},\frac{d}{d t} \operatorname{x4}(t)=-\frac{\mathit{P3}\, \mathit{cos\phi } \operatorname{\tau }(t)+{{\mathit{P3}}^{2}}\, \mathit{cos\phi }\, \mathit{sin\phi }\, {{\operatorname{x4}(t)}^{2}}-2 \mathit{P2}\, \mathit{P3}\, {{\mathit{cos\phi }}^{2}}\, \mathit{sin\phi } \operatorname{x2}(t) \operatorname{x4}(t)+\left( -{{\mathit{P2}}^{2}}\, \mathit{cos\phi }\, {{\mathit{sin\phi }}^{3}}-\mathit{P1}\, \mathit{P2}\, \mathit{cos\phi }\, \mathit{sin\phi }\right) \, {{\operatorname{x2}(t)}^{2}}+\mathit{P2}\, \mathit{P4} g\, {{\mathit{sin\phi }}^{3}}+\mathit{P1}\, \mathit{P4} g\, \mathit{sin\phi }}{d}]]\mbox{}
+\]
+%%%%%%%%%%%%%%%
+\ensuremath{\theta}=0, \ensuremath{\phi}=\ensuremath{\pi}近傍における近似（sin\ensuremath{\phi}=\ensuremath{\phi}, cos\ensuremath{\phi}=1），二次以上の項の無視
+
+
+
+
+\noindent
+%%%%%%%%%%%%%%%
+%%% INPUT:
+\begin{minipage}[t]{4em}\color{red}\bf
+ \ensuremath{\longrightarrow}  
+\end{minipage}
+\begin{minipage}[t]{\textwidth}\color{blue}
+ratsubst(x3(t), sin\ensuremath{\phi}, F)\$ ratsubst(1, cos\ensuremath{\phi}, \%)\$ ratsubst(0, x2(t)\^{}2, \%)\$ ratsubst(0, x4(t)\^{}2, \%)\$ ratsubst(0, x2(t)*x4(t), \%)\$ ratsubst(0, x3(t)\^{}3, \%);
+
+
+\end{minipage}
+%%% OUTPUT:
+\[\displaystyle \tag{\% o58} 
+[[\frac{d}{d t} \operatorname{x2}(t)=\frac{\left( \mathit{P5}+\mathit{P2}\right)  \operatorname{\tau }(t)+\mathit{P3}\, \mathit{P4} g \operatorname{x3}(t)}{d},\frac{d}{d t} \operatorname{x4}(t)=-\frac{\mathit{P3} \operatorname{\tau }(t)+\mathit{P1}\, \mathit{P4} g \operatorname{x3}(t)}{d}]]\mbox{}
+\]
+%%%%%%%%%%%%%%%
+\end{document}

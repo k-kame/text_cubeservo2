@@ -1,0 +1,8 @@
+maxima/tmp$$.ps
+*.tex~
+*.pbm
+*.aux
+*.@@@
+*.idx
+*.dvi
+*.toc
