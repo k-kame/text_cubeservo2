@@ -4,6 +4,7 @@
 
 \setlength{\parskip}{\medskipamount}
 \setlength{\parindent}{0pt}
+\setlength{\topmargin}{-15mm}
 \setlength{\oddsidemargin}{-10mm}
 \setlength{\evensidemargin}{-10mm}
 \setlength{\textwidth}{180mm}
@@ -30,7 +31,6 @@
         \ifthenelse{\lengthtest{\pictureboxheight>.80\textheight}}
         {
             \includegraphics[width=.95\linewidth,height=.80\textheight,keepaspectratio]{#1}
-            
         }
         {
             \includegraphics{#1}
@@ -47,17 +47,110 @@
 \begin{document}
 
 \pagebreak{}
-{\Huge {\sc 台車型倒立振子のラグランジュ法によるモデル化
-
-}}
+%{\Huge {\sc 台車型倒立振子のラグランジュ法によるモデル化}}
 \setcounter{section}{0}
 \setcounter{subsection}{0}
 \setcounter{figure}{0}
+%%%==================================================
+\section{台車型倒立振子のラグランジュ法によるモデル化（手順）}
 
+
+\underline{慣性モーメントを求める}
+\begin{displaymath}
+ J = \frac{4}{3} m \ell^2
+\end{displaymath}
+
+\underline{振子重心位置／速度を表す}
+\begin{eqnarray*}
+ x_g(t) &=& x(t) + \ell\sin\theta(t)\\
+ y_g(t) &=& \ell\cos\theta(t)\\
+ v_g(t) &=& \sqrt{ \{\dot{x}_g(t)\}^2 + \{\dot{y}_g(t)\}^2 }
+\end{eqnarray*}
+
+\underline{個々のエネルギーを求める（運動／ポテンシャル／散逸）}\\
+\begin{tabular}{lc}
+ \begin{minipage}{90mm}
+  \begin{enumerate}
+   \item 台車のエネルギー
+	 \begin{enumerate}
+	  \item $Kc$ : 運動エネルギー
+		\begin{enumerate}
+		 \item ${Kc}_h$ : 並進
+		 \item ${Kc}_r$ : 回転
+		\end{enumerate}
+	  \item $Uc$ : ポテンシャルエネルギー
+	  \item $Nc$ : 散逸エネルギー（非保存力）
+	 \end{enumerate}
+   \item 振子のエネルギー
+   \begin{enumerate}
+    \item $Kp$ : 運動エネルギー
+	  \begin{enumerate}
+	   \item ${Kp}_h$ : 並進
+	   \item ${Kp}_r$ : 回転
+	  \end{enumerate}
+    \item $Up$ : ポテンシャルエネルギー
+    \item $Np$ : 散逸エネルギー（非保存力）
+   \end{enumerate}
+  \end{enumerate}
+  %%%-----
+ \end{minipage}
+ &
+ \begin{minipage}{90mm}
+  %%%-----
+  \begin{tabular}{ll}
+   \hline
+   台車のエネルギー： & \\\hline
+   $Kc$ : 運動エネルギー & $Kc:={Kc}_h + {Kc}_r$ \\\hline
+   ${Kc}_h$ : 並進 & ${Kc}_h:=\frac{1}{2}mv_g^2(t)$ \\\hline
+   ${Kc}_r$ : 回転 & ${Kc}_r:=0$ \\\hline
+   $Uc$ : ポテンシャルエネルギー & $Uc:=0$ \\\hline
+   $Nc$ : 散逸エネルギー（非保存力）& $Nc:=\frac{1}{2}C_M \dot{x}^2(t)$ \\\hline\hline
+   振子のエネルギー： & \\\hline
+   $Kp$ : 運動エネルギー & $Kp:={Kp}_h + {Kp}_r$ \\\hline
+   ${Kp}_h$ : 並進 & ${Kp}_h:=0$ \\\hline
+   ${Kp}_r$ : 回転 & ${Kp}_r:=\frac{1}{2}J{\dot{\theta}(t)}^2$ \\\hline
+   $Up$ : ポテンシャルエネルギー & $Up:=mg\ell\cos\theta(t)$ \\\hline
+   $Np$ : 散逸エネルギー（非保存力） & $Np:=\frac{1}{2}C_m \dot{\theta}^2(t)$ \\\hline
+  \end{tabular}
+  %%%-----
+ \end{minipage}
+\end{tabular}
+
+\underline{系のエネルギーを求める（運動／ポテンシャル／散逸）} 
+ \begin{eqnarray*}
+  T(t) &:=& {Kc}_h + {Kc}_r\\
+  U(t) &:=& Uc + Up \\
+  F(t) &:=& Nc + Np
+ \end{eqnarray*}
+
+\underline{ラグランジュ関数を定義する}
+\begin{eqnarray*}
+ L(t) &:=& T(t) - U(t)\\
+\end{eqnarray*}
+
+\underline{ラグランジュ方程式を定義する}
+\begin{eqnarray*}
+ 0 &=&
+  \frac{d}{dt} \left( \frac{\partial T}{\partial \dot{\theta}} \right)
+  - \frac{\partial T}{\partial \theta}
+  + \frac{\partial U}{\partial \theta}
+  + \frac{\partial F}{\partial \dot{\theta}}\\[1ex]
+ u(t) &=&
+  \frac{d}{dt} \left( \frac{\partial T}{\partial \dot{x}} \right)
+  - \frac{\partial T}{\partial x}
+  + \frac{\partial U}{\partial x}
+  + \frac{\partial F}{\partial \dot{x}}
+\end{eqnarray*}
+
+
+
+
+
+
+%%%==================================================
+\newpage
+\section{台車型倒立振子のラグランジュ法によるモデル化（MAXIMAによる計算）}
 振子のピン止め周りの回転運動エネルギー
-
-
-
 
 \noindent
 %%%%%%%%%%%%%%%
@@ -67,7 +160,6 @@
 \end{minipage}
 \begin{minipage}[t]{\textwidth}\color{blue}
 Jm : 4/3*m*l\^{}2; /* 振子の慣性モーメント */
-
 
 \end{minipage}
 %%% OUTPUT:
@@ -97,9 +189,6 @@ Trot(t) := 1/2*Jm*diff(\ensuremath{\theta}(t),t)\^{}2; /* 振子の回転運動�
 %%%%%%%%%%%%%%%
 振子の並進運動エネルギー
 
-
-
-
 \noindent
 %%%%%%%%%%%%%%%
 %%% INPUT:
@@ -108,7 +197,6 @@ Trot(t) := 1/2*Jm*diff(\ensuremath{\theta}(t),t)\^{}2; /* 振子の回転運動�
 \end{minipage}
 \begin{minipage}[t]{\textwidth}\color{blue}
 xG(t) := x(t) + l*sin(\ensuremath{\theta}(t)); /* 振子重心のx座標 */
-
 
 \end{minipage}
 %%% OUTPUT:
