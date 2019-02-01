@@ -709,14 +709,14 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="1"
-     inkscape:cx="730.68229"
-     inkscape:cy="467.78662"
+     inkscape:cx="566.18229"
+     inkscape:cy="707.78662"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="true"
-     inkscape:window-width="1680"
-     inkscape:window-height="997"
-     inkscape:window-x="3278"
+     inkscape:window-width="1920"
+     inkscape:window-height="1027"
+     inkscape:window-x="1358"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
      inkscape:snap-to-guides="true"
@@ -740,7 +740,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -876,18 +876,18 @@
        inkscape:export-ydpi="90" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46666622px;line-height:5.46805573px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       x="70.302078"
-       y="73.667412"
+       style="font-size:8.46666622px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:5.46805573px;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal'"
+       x="71.213707"
+       y="72.035072"
        id="text5843"
        inkscape:export-filename="C:\Users\k_kame\Documents\projects\text_qubeservo2\pendulum_h.png"
        inkscape:export-xdpi="90"
        inkscape:export-ydpi="90"><tspan
          sodipodi:role="line"
-         x="70.302078"
-         y="73.667412"
-         style="font-size:8.46666622px;line-height:5.46805573px;stroke-width:0.26458332"
-         id="tspan5845">θ</tspan></text>
+         x="71.213707"
+         y="72.035072"
+         style="font-size:8.46666622px;line-height:5.46805573px"
+         id="tspan5845">θ(t)</tspan></text>
     <flowRoot
        xml:space="preserve"
        id="flowRoot5849"
@@ -916,7 +916,7 @@
    id="tspan5875">M</tspan></tspan></text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46666622px;line-height:5.46805573px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       style="font-size:8.46666622px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:5.46805573px;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal'"
        x="52.000004"
        y="25"
        id="text5843-0-3"
@@ -926,10 +926,10 @@
          sodipodi:role="line"
          x="52.000004"
          y="25"
-         style="font-size:8.46666622px;line-height:5.46805573px;stroke-width:0.26458332"
+         style="font-size:8.46666622px;line-height:5.46805573px"
          id="tspan5845-2-2">C<tspan
-   style="font-size:4.23333311px;stroke-width:0.26458332"
-   id="tspan5875-5">p</tspan></tspan></text>
+   style="font-size:4.51555565px"
+   id="tspan6009">m</tspan></tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46666622px;line-height:5.46805573px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
@@ -1020,7 +1020,7 @@
        inkscape:export-ydpi="90" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46666622px;line-height:5.46805573px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       style="font-size:8.46666622px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:5.46805573px;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal'"
        x="25.000002"
        y="16"
        id="text5843-0-2-5"
@@ -1030,8 +1030,8 @@
          sodipodi:role="line"
          x="25.000002"
          y="16"
-         style="font-size:8.46666622px;line-height:5.46805573px;stroke-width:0.26458332"
-         id="tspan5845-2-3-8">x</tspan></text>
+         style="font-size:8.46666622px;line-height:5.46805573px"
+         id="tspan5845-2-3-8">x(t)</tspan></text>
     <circle
        style="fill:none;fill-opacity:0.98142413;stroke:#000000;stroke-width:0.28222221;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="path7691"
@@ -2518,5 +2518,39 @@
          id="tspan5845-2-21-1-5-8">J<tspan
    style="font-size:4.23333311px"
    id="tspan5875-4-1-5-1">p</tspan></tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:3.74999998000000010;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none;marker-end:url(#Arrow1Send)"
+       d="m 301.1811,95.669269 53.14961,0"
+       id="path3336"
+       inkscape:connector-curvature="0"
+       transform="matrix(0.28222223,0,0,0.28222223,-1.3919578e-6,0)" />
+    <text
+       xml:space="preserve"
+       style="font-size:8.46666622px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:5.46805573px;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal'"
+       x="99.839996"
+       y="23.84001"
+       id="text5843-0-2-17"
+       inkscape:export-filename="C:\Users\k_kame\Documents\projects\text_qubeservo2\pendulum_h.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90"><tspan
+         sodipodi:role="line"
+         x="99.839996"
+         y="23.84001"
+         style="font-size:8.46666622px;line-height:5.46805573px"
+         id="tspan5845-2-3-4">u(t)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:8.46666622px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:5.46805573px;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal'"
+       x="67.257782"
+       y="56.999996"
+       id="text5843-0-2-0"
+       inkscape:export-filename="C:\Users\k_kame\Documents\projects\text_qubeservo2\pendulum_h.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90"><tspan
+         sodipodi:role="line"
+         x="67.257782"
+         y="56.999996"
+         style="font-size:8.46666622px;line-height:5.46805573px"
+         id="tspan5845-2-3-94">m</tspan></text>
   </g>
 </svg>
