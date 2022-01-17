@@ -22,14 +22,45 @@
 %% in the same archive or directory.)
 \NeedsTeXFormat{pLaTeX2e}
 \ProvidesPackage{kame}[2004/11/13 v0.1 test version]
+% 
+
+\newtheorem{example}{Example}[section]                 % 例
+% \newtheorem{define}{定義}[section]                     % 定義
+
 \newcommand{\T}{{\rm T}}
 \newcommand{\size}[1]{\in {\bf R}^{#1}}
 \newcommand{\ct}{\vspace*{0.2ex}\cr\vspace*{0.2ex}}
 \newcommand{\iproduct}[2]{\langle #1 , #2 \rangle}
 \newcommand{\rspan}[1]{\mbox{span}_{\mbox{\scriptsize row}}\{#1\}}
+
 \newcommand{\cspan}[1]{\mbox{span}_{\mbox{\scriptsize col}}\{#1\}}
 \newcommand{\rank}[1]{\mbox{rank}\{#1\}}
 
+\newcommand{\dfrac}[2]{\displaystyle\frac{#1}{#2}}     % 
+
+%
+\newcommand{\topic}[1]{\noindent\underline{{\bf #1}}：} % 小トピック
+\newcommand{\cmt}[1]{\noindent【#1】}                  % 小トピック
+\newcommand{\note}[2]{\begin{description}\item[#1] #2 \end{description}}
+%
+
+\newcommand{\sep}[0]{\begin{center}------------------------------------------------------------------------\end{center}}
+%
+\newcommand{\centerbox}[2]{\fbox{\begin{minipage}{#1}\begin{center} #2 \end{center}\end{minipage}}}
+%
+
+\newcommand{\LA}{\mathcal{L}}                          % Laplace Trans.
+\newcommand{\LAI}{\mathcal{L}^{-1}}                    % Laplace inverse Trans.
+\newcommand{\FU}{\mathcal{F}}                          % Fourier Trans.
+
+\newcommand{\tA}{\tilde{A}}
+\newcommand{\tb}{\tilde{b}}
+
+\newcommand{\brank}[1]{\ \framebox{\ #1\ }\ }
+
+% ==================================================
+% ==================================================
+% ==================================================
 \def\eqnarray{%
    \stepcounter{equation}%
    \def\@currentlabel{\p@equation\theequation}%
