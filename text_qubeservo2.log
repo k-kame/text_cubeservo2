@@ -1,4 +1,4 @@
-This is e-upTeX, Version 3.14159265-p3.7.1-u1.22-161114-2.6 (utf8.uptex) (TeX Live 2017/Debian) (preloaded format=uplatex 2020.4.20)  17 JAN 2022 13:28
+This is e-upTeX, Version 3.14159265-p3.7.1-u1.22-161114-2.6 (utf8.uptex) (TeX Live 2017/Debian) (preloaded format=uplatex 2020.4.20)  17 JAN 2022 14:04
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -219,16 +219,12 @@ File: pendulum_h.eps Graphic file (type eps)
 
 <pendulum_h.eps>
 File: pendulum_r.eps Graphic file (type eps)
- <pendulum_r.eps> [6]
+ <pendulum_r.eps> [6] [7]
 File: pendulum_h.eps Graphic file (type eps)
- <pendulum_h.eps> [7]
+ <pendulum_h.eps> [8]
 File: pendulum_fulutamodel.eps Graphic file (type eps)
 
-<pendulum_fulutamodel.eps>
-Overfull \vbox (14.14714pt too high) has occurred while \output is active []
-
-
-[8] [9] (./text_qubeservo2.aux) ) 
+<pendulum_fulutamodel.eps> [9] [10] (./text_qubeservo2.aux) ) 
 Here is how much of TeX's memory you used:
  1607 strings out of 493636
  20733 string characters out of 6150722
@@ -238,4 +234,4 @@ Here is how much of TeX's memory you used:
  934 hyphenation exceptions out of 8191
  25i,8n,29p,334b,294s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on text_qubeservo2.dvi (9 pages, 8620 bytes).
+Output written on text_qubeservo2.dvi (10 pages, 9888 bytes).

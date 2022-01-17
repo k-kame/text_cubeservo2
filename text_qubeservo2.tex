@@ -99,9 +99,8 @@
 
 %%%--------------------------------------------------
 \newpage
-\subsection{クレーンの種類}
+\subsection{クレーンの種類（（社）日本クレーン協会HPより転載）}
 %%%--------------------------------------------------
-
 \begin{center}
  \begin{tabular}{cc}
   天井クレーン &  ジブクレーン\\
@@ -131,42 +130,56 @@
  \end{tabular}
 \end{center}
 
- \begin{flushright}
-  （社）日本クレーン協会HPより転載 
- \end{flushright}
-
+%%%--------------------------------------------------
 \newpage
-
-
-%%%--------------------------------------------------
-\section{クレーンのモデル化}
+\section{クレーンのモデル}
 %%%--------------------------------------------------
 \begin{center}
- \begin{tabular}{cc}
-  台車型倒立振子 & 古田式倒立振子
-  \\
-  \includegraphics[height=70mm]{pendulum_h.eps}\hspace*{30mm}
-  &
-      \includegraphics[height=70mm]{pendulum_r.eps}
- \end{tabular}
+    \begin{tabular}{cc}
+        台車型倒立振子（水平移動） & 古田式倒立振子（回転移動）\\
+        %   
+        \includegraphics[height=70mm]{pendulum_h.eps}\hspace*{30mm}
+        &
+        \includegraphics[height=70mm]{pendulum_r.eps}
+    \end{tabular}
 \end{center}
 
 %%%--------------------------------------------------
-\newpage\section{台車式倒立振子のモデル化}
+\newpage
+\section{モデル化の手順}
 %%%--------------------------------------------------
-\begin{center}
- \includegraphics[height=70mm]{pendulum_h.eps}
-\end{center}
+\begin{enumerate}
+    \item 対象の抽象化／簡易化（近似）によるモデル化
+    \item 数学モデルの導出（非線形）（ラグランジュ法／システム同定等による）
+    \item 数学モデルの線形化
+    \item 状態空間表現の導出
+    \item 可制御性・可観測性の確認
+    \item レギュレーター／最適制御器の設計／シミュレーションによる性能確認
+    \item オブザーバーの設計／シミュレーションによる性能確認
+    \item 結合系のシミュレーションによる性能確認
+\end{enumerate}
 
 %%%--------------------------------------------------
-\newpage\section{台車式倒立振子のモデル化}
+\newpage
+\section{台車型倒立振子のモデル}
 %%%--------------------------------------------------
 \begin{center}
- \includegraphics[height=160mm]{pendulum_fulutamodel.eps}
+    \includegraphics[height=70mm]{pendulum_h.eps}
 \end{center}
+（詳細は別紙を参照）
 
 %%%--------------------------------------------------
-\newpage\section{「数値計算」と「コンピューター代数」／MAXIMA概要}
+\newpage
+\section{古田式倒立振子（回転移動）のモデル}
+%%%--------------------------------------------------
+\begin{center}
+ \includegraphics[height=140mm]{pendulum_fulutamodel.eps}
+\end{center}
+（詳細は別紙を参照）
+
+%%%--------------------------------------------------
+\newpage
+\section{「数値計算」と「コンピューター代数」／MAXIMA概要}
 %%%--------------------------------------------------
 
 \begin{description}
@@ -193,8 +206,6 @@
 
    実装としてはMAXIMA（無料）,Mathematica, MAPLE（有料）が有名
 \end{description}
-
-
 
 %%%================================================== 
 \end{document}
