@@ -1,202 +1,241 @@
-This is e-pTeX, Version 3.1415926-p3.4-130605-2.6 (sjis) (TeX Live 2013/W32TeX) (format=platex 2013.12.31)  7 JAN 2019 17:34
+This is e-upTeX, Version 3.14159265-p3.7.1-u1.22-161114-2.6 (utf8.uptex) (TeX Live 2017/Debian) (preloaded format=uplatex 2020.4.20)  17 JAN 2022 13:28
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
-**text_qubeservo2.tex
-(./text_qubeservo2.tex
-pLaTeX2e <2006/11/10> (based on LaTeX2e <2011/06/27> patch level 0)
-Babel <3.9h> and hyphenation patterns for 78 languages loaded.
-(c:/w32tex/share/texmf-dist/tex/platex/base/jarticle.cls
-Document Class: jarticle 2006/06/27 v1.6 Standard pLaTeX class
-\c@@paper=\count81
-(c:/w32tex/share/texmf-dist/tex/platex/base/jsize10.clo
-File: jsize10.clo 2006/06/27 v1.6 Standard pLaTeX file (size option)
-)
+**/mnt/c/Users/PXB10/Documents/project_bitbucket/text_qubeservo2/text_qubeservo
+2
+
+(/mnt/c/Users/PXB10/Documents/project_bitbucket/text_qubeservo2/text_qubeservo2
+.tex
+pLaTeX2e <2017/10/28u01>+4 (based on LaTeX2e <2017-04-15>)
+Babel <3.18> and hyphenation patterns for 84 language(s) loaded.
+(/usr/share/texlive/texmf-dist/tex/platex/jsclasses/jsarticle.cls
+Document Class: jsarticle 2017/10/04 jsclasses (okumura, texjporg)
+\jsc@mpt=\dimen118
+\jsc@mmm=\dimen119
+\jsc@smallskipamount=\skip41
+LaTeX Info: Redefining \rmfamily on input line 471.
+LaTeX Info: Redefining \sffamily on input line 474.
+LaTeX Info: Redefining \ttfamily on input line 477.
+LaTeX Info: Redefining \textmc on input line 481.
+LaTeX Info: Redefining \textgt on input line 483.
+\symmincho=\mathgroup4
+LaTeX Font Info:    Overwriting symbol font `mincho' in version `bold'
+(Font)                  JY2/mc/m/n --> JY2/gt/m/n on input line 545.
+LaTeX Font Info:    Font shape `JT2/mc/m/n' will be
+(Font)              scaled to size 9.24683pt on input line 736.
+LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
+(Font)              scaled to size 9.24683pt on input line 736.
+\fullwidth=\dimen120
+LaTeX Font Info:    Font shape `JT2/mc/m/n' will be
+(Font)              scaled to size 7.39746pt on input line 889.
+LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
+(Font)              scaled to size 7.39746pt on input line 889.
 \c@part=\count82
 \c@section=\count83
 \c@subsection=\count84
 \c@subsubsection=\count85
 \c@paragraph=\count86
 \c@subparagraph=\count87
+\@abstractbox=\box42
 \c@figure=\count88
 \c@table=\count89
-\abovecaptionskip=\skip41
-\belowcaptionskip=\skip42
-\symmincho=\mathgroup4
-LaTeX Font Info:    Overwriting symbol font `mincho' in version `bold'
-(Font)                  JY1/mc/m/n --> JY1/gt/m/n on input line 601.
-\toclineskip=\dimen118
-\@lnumwidth=\dimen119
-\bibindent=\dimen120
+\abovecaptionskip=\skip42
+\belowcaptionskip=\skip43
+\jsc@tocl@width=\dimen121
+\@lnumwidth=\dimen122
+\bibindent=\dimen123
+(/usr/share/texlive/texmf-dist/tex/platex/jsclasses/jslogo.sty
+Package: jslogo 2017/02/24 okumura, texjporg
+LaTeX Info: Redefining \TeX on input line 94.
+LaTeX Info: Redefining \LaTeX on input line 147.
+LaTeX Info: Redefining \LaTeXe on input line 200.
+)
 \heisei=\count90
 )
-(c:/w32tex/share/texmf-dist/tex/latex/base/makeidx.sty
-Package: makeidx 2000/03/29 v1.0m Standard LaTeX package
+(/usr/share/texlive/texmf-dist/tex/latex/base/makeidx.sty
+Package: makeidx 2014/09/29 v1.0m Standard LaTeX package
 )
-(c:/w32tex/share/texmf-dist/tex/latex/graphics/graphicx.sty
-Package: graphicx 1999/02/16 v1.0f Enhanced LaTeX Graphics (DPC,SPQR)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2017/06/01 v1.1a Enhanced LaTeX Graphics (DPC,SPQR)
 
-(c:/w32tex/share/texmf-dist/tex/latex/graphics/keyval.sty
-Package: keyval 1999/03/16 v1.13 key=value parser (DPC)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2014/10/28 v1.15 key=value parser (DPC)
 \KV@toks@=\toks15
 )
-(c:/w32tex/share/texmf-dist/tex/latex/graphics/graphics.sty
-Package: graphics 2009/02/05 v1.0o Standard LaTeX Graphics (DPC,SPQR)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2017/06/25 v1.2c Standard LaTeX Graphics (DPC,SPQR)
 
-(c:/w32tex/share/texmf-dist/tex/latex/graphics/trig.sty
-Package: trig 1999/03/16 v1.09 sin cos tan (DPC)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2016/01/03 v1.10 sin cos tan (DPC)
 )
-(c:/w32tex/share/texmf-dist/tex/latex/config/graphics.cfg
-File: graphics.cfg 2010/04/23 v1.9 graphics configuration of TeX Live
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
 )
-Package graphics Info: Driver file: dvips.def on input line 91.
+Package graphics Info: Driver file: dvips.def on input line 99.
 
-(c:/w32tex/share/texmf-dist/tex/latex/graphics/dvips.def
-File: dvips.def 1999/02/16 v3.0i Driver-dependant file (DPC,SPQR)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/dvips.def
+File: dvips.def 2017/06/20 v3.1d Graphics/color driver for dvips
 ))
-\Gin@req@height=\dimen121
-\Gin@req@width=\dimen122
+\Gin@req@height=\dimen124
+\Gin@req@width=\dimen125
 ) (./float.sty
 Package: float 1995/03/29 v1.2c Float enhancements (AL)
 \c@float@type=\count91
-\float@box=\box41
-\@floatcapt=\box42
-)
-(./mathchm2.sty
+\float@box=\box43
+\@floatcapt=\box44
+) (./mathchm2.sty
 File: mathchm2.sty 1996/08/30 v3.01 mathchm2 package 
 
 Package `mathchm2' (ver3.01) <August 30, 1996> [SF]
 [Macros for grouping equations with individual sequential numbers]
 [for LaTeX2.09 and LaTeX2e]
 \EQ@cnt=\count92
-\p@renwd=\dimen123
+\p@renwd=\dimen126
 Caution: mathchem.sty should not be incorporated after
  mathchm2.sty!
-\eqnframesep=\dimen124
-) (c:/w32tex/share/texmf-dist/tex/latex/tools/verbatim.sty
-Package: verbatim 2003/08/22 v1.5q LaTeX2e package for verbatim enhancements
+\eqnframesep=\dimen127
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/verbatim.sty
+Package: verbatim 2014/10/28 v1.5q LaTeX2e package for verbatim enhancements
 \every@verbatim=\toks16
 \verbatim@line=\toks17
 \verbatim@in@stream=\read1
 )
-(c:/w32tex/share/texmf-dist/tex/latex/titlesec/titlesec.sty
-Package: titlesec 2011/12/15 v2.10.0 Sectioning titles
-\ttl@box=\box43
-\beforetitleunit=\skip43
-\aftertitleunit=\skip44
-\ttl@plus=\dimen125
-\ttl@minus=\dimen126
+(/usr/share/texlive/texmf-dist/tex/latex/titlesec/titlesec.sty
+Package: titlesec 2016/03/21 v2.10.2 Sectioning titles
+\ttl@box=\box45
+\beforetitleunit=\skip44
+\aftertitleunit=\skip45
+\ttl@plus=\dimen128
+\ttl@minus=\dimen129
 \ttl@toksa=\toks18
-\titlewidth=\dimen127
-\titlewidthlast=\dimen128
-\titlewidthfirst=\dimen129
+\titlewidth=\dimen130
+\titlewidthlast=\dimen131
+\titlewidthfirst=\dimen132
 )
-(c:/w32tex/share/texmf-dist/tex/latex/setspace/setspace.sty
-Package: setspace 2000/12/01 6.7 Contributed and Supported LaTeX2e package
+(/usr/share/texlive/texmf-dist/tex/latex/setspace/setspace.sty
+Package: setspace 2011/12/19 v6.7a set line spacing
+)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/color.sty
+Package: color 2016/07/10 v1.1e Standard LaTeX Color (DPC)
 
-Package: `setspace' 6.7 <2000/12/01>
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package color Info: Driver file: dvips.def on input line 147.
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/dvipsnam.def
+File: dvipsnam.def 2016/06/17 v3.0m Driver-dependent file (DPC,SPQR)
+)) (./kame.sty
+Package: kame 2004/11/13 v0.1 test version
+\c@example=\count93
 )
 \@indexfile=\write3
 \openout3 = `text_qubeservo2.idx'.
 
 
 Writing index file text_qubeservo2.idx
-\c@example=\count93
-\c@define=\count94
-(c:/w32tex/share/texmf-dist/tex/latex/graphics/color.sty
-Package: color 2005/11/14 v1.0j Standard LaTeX Color (DPC)
-
-(c:/w32tex/share/texmf-dist/tex/latex/config/color.cfg
-File: color.cfg 2007/01/18 v1.5 color configuration of teTeX/TeXLive
-)
-Package color Info: Driver file: dvips.def on input line 130.
-
-(c:/w32tex/share/texmf-dist/tex/latex/graphics/dvipsnam.def
-File: dvipsnam.def 1999/02/16 v3.0i Driver-dependant file (DPC,SPQR)
-))
 (./text_qubeservo2.aux)
 \openout1 = `text_qubeservo2.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 55.
-LaTeX Font Info:    ... okay on input line 55.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 55.
-LaTeX Font Info:    ... okay on input line 55.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 55.
-LaTeX Font Info:    ... okay on input line 55.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 55.
-LaTeX Font Info:    ... okay on input line 55.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 55.
-LaTeX Font Info:    ... okay on input line 55.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 55.
-LaTeX Font Info:    ... okay on input line 55.
-LaTeX Font Info:    Checking defaults for JY1/mc/m/n on input line 55.
-LaTeX Font Info:    ... okay on input line 55.
-LaTeX Font Info:    Checking defaults for JT1/mc/m/n on input line 55.
-LaTeX Font Info:    ... okay on input line 55.
-LaTeX Font Info:    Font shape `JT1/mc/bx/n' in size <20.74> not available
-(Font)              Font shape `JT1/gt/m/n' tried instead on input line 57.
-LaTeX Font Info:    Font shape `JY1/mc/bx/n' in size <20.74> not available
-(Font)              Font shape `JY1/gt/m/n' tried instead on input line 57.
- (./text_qubeservo2.toc)
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 58.
+LaTeX Font Info:    ... okay on input line 58.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 58.
+LaTeX Font Info:    ... okay on input line 58.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 58.
+LaTeX Font Info:    ... okay on input line 58.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 58.
+LaTeX Font Info:    ... okay on input line 58.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 58.
+LaTeX Font Info:    ... okay on input line 58.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 58.
+LaTeX Font Info:    ... okay on input line 58.
+LaTeX Font Info:    Checking defaults for JY2/mc/m/n on input line 58.
+LaTeX Font Info:    ... okay on input line 58.
+LaTeX Font Info:    Checking defaults for JT2/mc/m/n on input line 58.
+LaTeX Font Info:    ... okay on input line 58.
+LaTeX Font Info:    Font shape `JT2/mc/m/n' will be
+(Font)              scaled to size 19.17792pt on input line 59.
+LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
+(Font)              scaled to size 19.17792pt on input line 59.
+LaTeX Font Info:    Font shape `JT2/gt/m/n' will be
+(Font)              scaled to size 19.17792pt on input line 60.
+LaTeX Font Info:    Font shape `JY2/gt/m/n' will be
+(Font)              scaled to size 19.17792pt on input line 60.
+LaTeX Font Info:    Font shape `JT2/mc/bx/n' in size <20.74> not available
+(Font)              Font shape `JT2/gt/m/n' tried instead on input line 60.
+LaTeX Font Info:    Font shape `JT2/gt/m/n' will be
+(Font)              scaled to size 19.17792pt on input line 60.
+LaTeX Font Info:    Font shape `JY2/mc/bx/n' in size <20.74> not available
+(Font)              Font shape `JY2/gt/m/n' tried instead on input line 60.
+LaTeX Font Info:    Font shape `JY2/gt/m/n' will be
+(Font)              scaled to size 19.17792pt on input line 60.
+ (./text_qubeservo2.toc
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <20.74> on input line 2.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <14.4> on input line 2.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <12> on input line 2.
+LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
+(Font)              scaled to size 13.31541pt on input line 2.
+LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
+(Font)              scaled to size 11.09619pt on input line 2.
+)
 \tf@toc=\write4
 \openout4 = `text_qubeservo2.toc'.
 
  [1
 
 ]
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <20.74> on input line 64.
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <14.4> on input line 64.
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <12> on input line 64.
-File: crane_celling.eps Graphic file (type eps)
- <crane_celling.eps>
-File: crane_jib.eps Graphic file (type eps)
+LaTeX Font Info:    Try loading font information for OMS+cmr on input line 70.
 
-<crane_jib.eps>
+(/usr/share/texlive/texmf-dist/tex/latex/base/omscmr.fd
+File: omscmr.fd 2014/09/29 v2.5h Standard LaTeX font definitions
+)
+LaTeX Font Info:    Font shape `OMS/cmr/m/n' in size <20.74> not available
+(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 70.
+ [2] [3]
+File: crane_celling.eps Graphic file (type eps)
+
+<crane_celling.eps>
+File: crane_jib.eps Graphic file (type eps)
+ <crane_jib.eps>
 File: crane_bridge.eps Graphic file (type eps)
  <crane_bridge.eps>
 File: crane_unloader.eps Graphic file (type eps)
  <crane_unloader.eps>
-Overfull \vbox (11.76085pt too high) has occurred while \output is active []
+Overfull \vbox (9.76846pt too high) has occurred while \output is active []
 
 
-[2]
+[4]
 File: crane_truck.eps Graphic file (type eps)
  <crane_truck.eps>
 File: crane_crawler.eps Graphic file (type eps)
  <crane_crawler.eps>
 File: crane_floating.eps Graphic file (type eps)
- <crane_floating.eps> [3]
-LaTeX Font Info:    Try loading font information for OMS+cmr on input line 100.
-
-
-(c:/w32tex/share/texmf-dist/tex/latex/base/omscmr.fd
-File: omscmr.fd 1999/05/25 v2.5h Standard LaTeX font definitions
-)
-LaTeX Font Info:    Font shape `OMS/cmr/m/n' in size <20.74> not available
-(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 100.
+ <crane_floating.eps> [5]
 File: pendulum_h.eps Graphic file (type eps)
- <pendulum_h.eps>
+
+<pendulum_h.eps>
 File: pendulum_r.eps Graphic file (type eps)
-
-<pendulum_r.eps> [4]
+ <pendulum_r.eps> [6]
 File: pendulum_h.eps Graphic file (type eps)
- <pendulum_h.eps> [5]
+ <pendulum_h.eps> [7]
 File: pendulum_fulutamodel.eps Graphic file (type eps)
- <pendulum_fulutamodel.eps>
-Overfull \vbox (13.64714pt too high) has occurred while \output is active []
+
+<pendulum_fulutamodel.eps>
+Overfull \vbox (14.14714pt too high) has occurred while \output is active []
 
 
-[6] [7] (./text_qubeservo2.aux) ) 
+[8] [9] (./text_qubeservo2.aux) ) 
 Here is how much of TeX's memory you used:
- 1359 strings out of 493813
- 17327 string characters out of 6153890
- 77814 words of memory out of 5000000
- 4838 multiletter control sequences out of 15000+600000
- 11766 words of font info for 46 fonts, out of 8000000 for 9000
- 929 hyphenation exceptions out of 8191
- 25i,9n,30p,257b,285s stack positions out of 5000i,500n,10000p,500000b,80000s
+ 1607 strings out of 493636
+ 20733 string characters out of 6150722
+ 82731 words of memory out of 5000000
+ 5215 multiletter control sequences out of 15000+600000
+ 11435 words of font info for 54 fonts, out of 8000000 for 9000
+ 934 hyphenation exceptions out of 8191
+ 25i,8n,29p,334b,294s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on text_qubeservo2.dvi (7 pages, 5676 bytes).
+Output written on text_qubeservo2.dvi (9 pages, 8620 bytes).
