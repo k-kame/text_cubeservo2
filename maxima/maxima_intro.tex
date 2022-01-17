@@ -31,7 +31,6 @@
         \ifthenelse{\lengthtest{\pictureboxheight>.80\textheight}}
         {
             \includegraphics[width=.95\linewidth,height=.80\textheight,keepaspectratio]{#1}
-            
         }
         {
             \includegraphics{#1}
@@ -41,24 +40,15 @@
 \newlength{\thislabelwidth}
 \DeclareMathOperator{\abs}{abs}
 \usepackage{animate} % This package is required because the wxMaxima configuration option
-                      % "Export animations to TeX" was enabled when this file was generated.
-
+                     % "Export animations to TeX" was enabled when this file was generated.
 \definecolor{labelcolor}{RGB}{100,0,0}
 
+%%%-----
 \begin{document}
 
-\pagebreak{}
-{\Huge {\sc MAXIMAでできる事
+{\Huge {\sc MAXIMAでできる事}}
 
-}}
-\setcounter{section}{0}
-\setcounter{subsection}{0}
-\setcounter{figure}{0}
-
-関数の定義
-
-
-
+● 関数の定義
 
 \noindent
 %%%%%%%%%%%%%%%
@@ -68,15 +58,12 @@
 \end{minipage}
 \begin{minipage}[t]{\textwidth}\color{blue}
 f(t) := x(t)\^{}2 + 2*x(t) + 1;
-
-
 \end{minipage}
 %%% OUTPUT:
 \[\displaystyle \tag{\% o1} 
-\operatorname{f}(t):={{\operatorname{x}(t)}^{2}}+2 \operatorname{x}(t)+1\mbox{}
+    \operatorname{f}(t):={{\operatorname{x}(t)}^{2}}+2 \operatorname{x}(t)+1\mbox{}
 \]
 %%%%%%%%%%%%%%%
-
 
 \noindent
 %%%%%%%%%%%%%%%
@@ -86,18 +73,14 @@ f(t) := x(t)\^{}2 + 2*x(t) + 1;
 \end{minipage}
 \begin{minipage}[t]{\textwidth}\color{blue}
 g(t) := (x(t)+y(t)) * (3*x(t)\^{}2+2*x(t)+y(t));
-
-
 \end{minipage}
 %%% OUTPUT:
 \[\displaystyle \tag{\% o2} 
-\operatorname{g}(t):=\left( \operatorname{x}(t)+\operatorname{y}(t)\right) \, \left( 3 {{\operatorname{x}(t)}^{2}}+2 \operatorname{x}(t)+\operatorname{y}(t)\right) \mbox{}
+    \operatorname{g}(t):=\left( \operatorname{x}(t)+\operatorname{y}(t)\right) \, \left( 3 {{\operatorname{x}(t)}^{2}}+2 \operatorname{x}(t)+\operatorname{y}(t)\right) \mbox{}
 \]
 %%%%%%%%%%%%%%%
-式の操作：因数分解
 
-
-
+● 式の操作：因数分解
 
 \noindent
 %%%%%%%%%%%%%%%
@@ -107,18 +90,14 @@ g(t) := (x(t)+y(t)) * (3*x(t)\^{}2+2*x(t)+y(t));
 \end{minipage}
 \begin{minipage}[t]{\textwidth}\color{blue}
 factor(f(t));
-
-
 \end{minipage}
 %%% OUTPUT:
 \[\displaystyle \tag{\% o3} 
-{{\left( \operatorname{x}(t)+1\right) }^{2}}\mbox{}
+    {{\left( \operatorname{x}(t)+1\right) }^{2}}\mbox{}
 \]
 %%%%%%%%%%%%%%%
-式の操作：多項式の展開
 
-
-
+● 式の操作：多項式の展開
 
 \noindent
 %%%%%%%%%%%%%%%
@@ -128,18 +107,14 @@ factor(f(t));
 \end{minipage}
 \begin{minipage}[t]{\textwidth}\color{blue}
 expand(g(t));
-
-
 \end{minipage}
 %%% OUTPUT:
 \[\displaystyle \tag{\% o4} 
-{{\operatorname{y}(t)}^{2}}+3 {{\operatorname{x}(t)}^{2}} \operatorname{y}(t)+3 \operatorname{x}(t) \operatorname{y}(t)+3 {{\operatorname{x}(t)}^{3}}+2 {{\operatorname{x}(t)}^{2}}\mbox{}
+    {{\operatorname{y}(t)}^{2}}+3 {{\operatorname{x}(t)}^{2}} \operatorname{y}(t)+3 \operatorname{x}(t) \operatorname{y}(t)+3 {{\operatorname{x}(t)}^{3}}+2 {{\operatorname{x}(t)}^{2}}\mbox{}
 \]
 %%%%%%%%%%%%%%%
-微分・偏微分
 
-
-
+● 微分・偏微分
 
 \noindent
 %%%%%%%%%%%%%%%
@@ -149,15 +124,12 @@ expand(g(t));
 \end{minipage}
 \begin{minipage}[t]{\textwidth}\color{blue}
 diff(x(t), x);
-
-
 \end{minipage}
 %%% OUTPUT:
 \[\displaystyle \tag{\% o5} 
-\frac{d}{d x} \operatorname{x}(t)\mbox{}
+    \frac{d}{d x} \operatorname{x}(t)\mbox{}
 \]
 %%%%%%%%%%%%%%%
-
 
 \noindent
 %%%%%%%%%%%%%%%
@@ -167,15 +139,12 @@ diff(x(t), x);
 \end{minipage}
 \begin{minipage}[t]{\textwidth}\color{blue}
 expand(diff(f(t), t, 1)); /* 一階 */
-
-
 \end{minipage}
 %%% OUTPUT:
 \[\displaystyle \tag{\% o6} 
-2 \operatorname{x}(t) \left( \frac{d}{d t} \operatorname{x}(t)\right) +2 \left( \frac{d}{d t} \operatorname{x}(t)\right) \mbox{}
+    2 \operatorname{x}(t) \left( \frac{d}{d t} \operatorname{x}(t)\right) +2 \left( \frac{d}{d t} \operatorname{x}(t)\right) \mbox{}
 \]
 %%%%%%%%%%%%%%%
-
 
 \noindent
 %%%%%%%%%%%%%%%
@@ -185,15 +154,12 @@ expand(diff(f(t), t, 1)); /* 一階 */
 \end{minipage}
 \begin{minipage}[t]{\textwidth}\color{blue}
 diff(f(t), t, 2); /* 二階 */
-
-
 \end{minipage}
 %%% OUTPUT:
 \[\displaystyle \tag{\% o7} 
-2 \operatorname{x}(t) \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{x}(t)\right) +2 \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{x}(t)\right) +2 {{\left( \frac{d}{d t} \operatorname{x}(t)\right) }^{2}}\mbox{}
+    2 \operatorname{x}(t) \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{x}(t)\right) +2 \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{x}(t)\right) +2 {{\left( \frac{d}{d t} \operatorname{x}(t)\right) }^{2}}\mbox{}
 \]
 %%%%%%%%%%%%%%%
-
 
 \noindent
 %%%%%%%%%%%%%%%
@@ -203,18 +169,14 @@ diff(f(t), t, 2); /* 二階 */
 \end{minipage}
 \begin{minipage}[t]{\textwidth}\color{blue}
 expand(diff(g(t), x(t))); /* 偏微分\ensuremath{\partial}g(t) /\ensuremath{\partial}x(t) */
-
-
 \end{minipage}
 %%% OUTPUT:
 \[\displaystyle \tag{\% o8} 
-6 \operatorname{x}(t) \operatorname{y}(t)+3 \operatorname{y}(t)+9 {{\operatorname{x}(t)}^{2}}+4 \operatorname{x}(t)\mbox{}
+    6 \operatorname{x}(t) \operatorname{y}(t)+3 \operatorname{y}(t)+9 {{\operatorname{x}(t)}^{2}}+4 \operatorname{x}(t)\mbox{}
 \]
 %%%%%%%%%%%%%%%
-マス・ばね・ダンパーモデルの定義と解
 
-
-
+● マス・ばね・ダンパーモデルの定義と解
 
 \noindent
 %%%%%%%%%%%%%%%
@@ -224,15 +186,12 @@ expand(diff(g(t), x(t))); /* 偏微分\ensuremath{\partial}g(t) /\ensuremath{\pa
 \end{minipage}
 \begin{minipage}[t]{\textwidth}\color{blue}
 MSD : m*diff(x(t), t, 2) + c*diff(x(t), t, 1) + k*x(t) = u(t);
-
-
 \end{minipage}
 %%% OUTPUT:
 \[\displaystyle \tag{MSD}
-m\, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{x}(t)\right) +c\, \left( \frac{d}{d t} \operatorname{x}(t)\right) +k \operatorname{x}(t)=\operatorname{u}(t)\mbox{}
+    m\, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{x}(t)\right) +c\, \left( \frac{d}{d t} \operatorname{x}(t)\right) +k \operatorname{x}(t)=\operatorname{u}(t)\mbox{}
 \]
 %%%%%%%%%%%%%%%
-
 
 \noindent
 %%%%%%%%%%%%%%%
@@ -242,12 +201,10 @@ m\, \left( \frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{x}(t)\right) +c\, \left( 
 \end{minipage}
 \begin{minipage}[t]{\textwidth}\color{blue}
 ratexpand(solve(MSD, diff(x(t), t, 2)));
-
-
 \end{minipage}
 %%% OUTPUT:
 \[\displaystyle \tag{\% o10} 
-[\frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{x}(t)=-\frac{c\, \left( \frac{d}{d t} \operatorname{x}(t)\right) }{m}-\frac{k \operatorname{x}(t)}{m}+\frac{\operatorname{u}(t)}{m}]\mbox{}
+    [\frac{{{d}^{2}}}{d {{t}^{2}}} \operatorname{x}(t)=-\frac{c\, \left( \frac{d}{d t} \operatorname{x}(t)\right) }{m}-\frac{k \operatorname{x}(t)}{m}+\frac{\operatorname{u}(t)}{m}]\mbox{}
 \]
 %%%%%%%%%%%%%%%
 \end{document}
