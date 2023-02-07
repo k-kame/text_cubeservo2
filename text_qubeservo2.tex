@@ -1,7 +1,8 @@
 %%%　QubeServo2を使った自動制御・ロボット工学授業用コンテンツ
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % \documentclass[a4paper, landscape]{jarticle}
-\documentclass[a4paper, landscape, uplatex]{jsarticle} % < vscode
+% \documentclass[a4paper, landscape, uplatex]{jsarticle} % uplatex
+\documentclass[a4paper, landscape]{jsarticle} % platex
  % スライド用設定（divoutではmenuのpaper->landscapeにする）
 \setlength{\topmargin}{-20mm}
 \setlength{\oddsidemargin}{-10mm}
@@ -104,14 +105,14 @@
 \begin{center}
  \begin{tabular}{cc}
   天井クレーン &  ジブクレーン\\
-  \includegraphics[height=65mm]{crane_celling.eps}
+  \includegraphics[height=65mm]{figs/crane_celling.eps}
   &
-  \includegraphics[height=65mm]{crane_jib.eps}
+  \includegraphics[height=65mm]{figs/crane_jib.eps}
   \\
   橋形クレーン & アンローダ\\
-  \includegraphics[height=65mm]{crane_bridge.eps}
+  \includegraphics[height=65mm]{figs/crane_bridge.eps}
   &
-  \includegraphics[height=65mm]{crane_unloader.eps}
+  \includegraphics[height=65mm]{figs/crane_unloader.eps}
  \end{tabular}
 \end{center}
 
@@ -120,12 +121,12 @@
 \begin{center}
  \begin{tabular}{cc}
   トラッククレーン & クローラークレーン\\
-  \includegraphics[height=65mm]{crane_truck.eps}
+  \includegraphics[height=65mm]{figs/crane_truck.eps}
   &
-  \includegraphics[height=65mm]{crane_crawler.eps}
+  \includegraphics[height=65mm]{figs/crane_crawler.eps}
   \\
   浮きクレーン & \\
-  \includegraphics[height=65mm]{crane_floating.eps}
+  \includegraphics[height=65mm]{figs/crane_floating.eps}
   &
  \end{tabular}
 \end{center}
@@ -138,9 +139,9 @@
     \begin{tabular}{cc}
         台車型倒立振子（水平移動） & 古田式倒立振子（回転移動）\\
         %   
-        \includegraphics[height=70mm]{pendulum_h.eps}\hspace*{30mm}
+        \includegraphics[height=70mm]{figs/pendulum_h.eps}\hspace*{30mm}
         &
-        \includegraphics[height=70mm]{pendulum_r.eps}
+        \includegraphics[height=70mm]{figs/pendulum_r.eps}
     \end{tabular}
 \end{center}
 
@@ -164,7 +165,7 @@
 \section{台車型倒立振子のモデル}
 %%%--------------------------------------------------
 \begin{center}
-    \includegraphics[height=70mm]{pendulum_h.eps}
+    \includegraphics[height=70mm]{figs/pendulum_h.eps}
 \end{center}
 （詳細は別紙を参照）
 
@@ -173,7 +174,7 @@
 \section{古田式倒立振子（回転移動）のモデル}
 %%%--------------------------------------------------
 \begin{center}
- \includegraphics[height=140mm]{pendulum_fulutamodel.eps}
+ \includegraphics[height=140mm]{figs/pendulum_fulutamodel.eps}
 \end{center}
 （詳細は別紙を参照）
 
