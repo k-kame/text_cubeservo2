@@ -1,13 +1,10 @@
-This is e-upTeX, Version 3.14159265-p3.7.1-u1.22-161114-2.6 (utf8.uptex) (TeX Live 2017/Debian) (preloaded format=uplatex 2020.4.20)  17 JAN 2022 14:04
+This is e-pTeX, Version 3.14159265-p3.7.1-161114-2.6 (utf8.euc) (TeX Live 2017/Debian) (preloaded format=platex 2020.4.20)  6 FEB 2023 10:34
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
-**/mnt/c/Users/PXB10/Documents/project_bitbucket/text_qubeservo2/text_qubeservo
-2
-
-(/mnt/c/Users/PXB10/Documents/project_bitbucket/text_qubeservo2/text_qubeservo2
-.tex
-pLaTeX2e <2017/10/28u01>+4 (based on LaTeX2e <2017-04-15>)
+**text_qubeservo2
+(./text_qubeservo2.tex
+pLaTeX2e <2017/10/28>+4 (based on LaTeX2e <2017-04-15>)
 Babel <3.18> and hyphenation patterns for 84 language(s) loaded.
 (/usr/share/texlive/texmf-dist/tex/platex/jsclasses/jsarticle.cls
 Document Class: jsarticle 2017/10/04 jsclasses (okumura, texjporg)
@@ -21,16 +18,16 @@ LaTeX Info: Redefining \textmc on input line 481.
 LaTeX Info: Redefining \textgt on input line 483.
 \symmincho=\mathgroup4
 LaTeX Font Info:    Overwriting symbol font `mincho' in version `bold'
-(Font)                  JY2/mc/m/n --> JY2/gt/m/n on input line 545.
-LaTeX Font Info:    Font shape `JT2/mc/m/n' will be
-(Font)              scaled to size 9.24683pt on input line 736.
-LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
-(Font)              scaled to size 9.24683pt on input line 736.
+(Font)                  JY1/mc/m/n --> JY1/gt/m/n on input line 545.
+LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
+(Font)              scaled to size 9.60999pt on input line 736.
+LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
+(Font)              scaled to size 9.60999pt on input line 736.
 \fullwidth=\dimen120
-LaTeX Font Info:    Font shape `JT2/mc/m/n' will be
-(Font)              scaled to size 7.39746pt on input line 889.
-LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
-(Font)              scaled to size 7.39746pt on input line 889.
+LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
+(Font)              scaled to size 7.68799pt on input line 889.
+LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
+(Font)              scaled to size 7.68799pt on input line 889.
 \c@part=\count82
 \c@section=\count83
 \c@subsection=\count84
@@ -138,38 +135,38 @@ Writing index file text_qubeservo2.idx
 (./text_qubeservo2.aux)
 \openout1 = `text_qubeservo2.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for JY2/mc/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for JT2/mc/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Font shape `JT2/mc/m/n' will be
-(Font)              scaled to size 19.17792pt on input line 59.
-LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
-(Font)              scaled to size 19.17792pt on input line 59.
-LaTeX Font Info:    Font shape `JT2/gt/m/n' will be
-(Font)              scaled to size 19.17792pt on input line 60.
-LaTeX Font Info:    Font shape `JY2/gt/m/n' will be
-(Font)              scaled to size 19.17792pt on input line 60.
-LaTeX Font Info:    Font shape `JT2/mc/bx/n' in size <20.74> not available
-(Font)              Font shape `JT2/gt/m/n' tried instead on input line 60.
-LaTeX Font Info:    Font shape `JT2/gt/m/n' will be
-(Font)              scaled to size 19.17792pt on input line 60.
-LaTeX Font Info:    Font shape `JY2/mc/bx/n' in size <20.74> not available
-(Font)              Font shape `JY2/gt/m/n' tried instead on input line 60.
-LaTeX Font Info:    Font shape `JY2/gt/m/n' will be
-(Font)              scaled to size 19.17792pt on input line 60.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 59.
+LaTeX Font Info:    ... okay on input line 59.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 59.
+LaTeX Font Info:    ... okay on input line 59.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 59.
+LaTeX Font Info:    ... okay on input line 59.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 59.
+LaTeX Font Info:    ... okay on input line 59.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 59.
+LaTeX Font Info:    ... okay on input line 59.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 59.
+LaTeX Font Info:    ... okay on input line 59.
+LaTeX Font Info:    Checking defaults for JY1/mc/m/n on input line 59.
+LaTeX Font Info:    ... okay on input line 59.
+LaTeX Font Info:    Checking defaults for JT1/mc/m/n on input line 59.
+LaTeX Font Info:    ... okay on input line 59.
+LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
+(Font)              scaled to size 19.9311pt on input line 60.
+LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
+(Font)              scaled to size 19.9311pt on input line 60.
+LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
+(Font)              scaled to size 19.9311pt on input line 61.
+LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
+(Font)              scaled to size 19.9311pt on input line 61.
+LaTeX Font Info:    Font shape `JT1/mc/bx/n' in size <20.74> not available
+(Font)              Font shape `JT1/gt/m/n' tried instead on input line 61.
+LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
+(Font)              scaled to size 19.9311pt on input line 61.
+LaTeX Font Info:    Font shape `JY1/mc/bx/n' in size <20.74> not available
+(Font)              Font shape `JY1/gt/m/n' tried instead on input line 61.
+LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
+(Font)              scaled to size 19.9311pt on input line 61.
  (./text_qubeservo2.toc
 LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <20.74> on input line 2.
@@ -177,10 +174,10 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <14.4> on input line 2.
 LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <12> on input line 2.
-LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
-(Font)              scaled to size 13.31541pt on input line 2.
-LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
-(Font)              scaled to size 11.09619pt on input line 2.
+LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
+(Font)              scaled to size 13.83836pt on input line 2.
+LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
+(Font)              scaled to size 11.53198pt on input line 2.
 )
 \tf@toc=\write4
 \openout4 = `text_qubeservo2.toc'.
@@ -188,50 +185,51 @@ LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
  [1
 
 ]
-LaTeX Font Info:    Try loading font information for OMS+cmr on input line 70.
+LaTeX Font Info:    Try loading font information for OMS+cmr on input line 71.
 
 (/usr/share/texlive/texmf-dist/tex/latex/base/omscmr.fd
 File: omscmr.fd 2014/09/29 v2.5h Standard LaTeX font definitions
 )
 LaTeX Font Info:    Font shape `OMS/cmr/m/n' in size <20.74> not available
-(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 70.
+(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 71.
  [2] [3]
-File: crane_celling.eps Graphic file (type eps)
+File: figs/crane_celling.eps Graphic file (type eps)
 
-<crane_celling.eps>
-File: crane_jib.eps Graphic file (type eps)
- <crane_jib.eps>
-File: crane_bridge.eps Graphic file (type eps)
- <crane_bridge.eps>
-File: crane_unloader.eps Graphic file (type eps)
- <crane_unloader.eps>
-Overfull \vbox (9.76846pt too high) has occurred while \output is active []
+<figs/crane_celling.eps>
+File: figs/crane_jib.eps Graphic file (type eps)
+ <figs/crane_jib.eps>
+File: figs/crane_bridge.eps Graphic file (type eps)
+ <figs/crane_bridge.eps>
+File: figs/crane_unloader.eps Graphic file (type eps)
+
+<figs/crane_unloader.eps>
+Overfull \vbox (9.76843pt too high) has occurred while \output is active []
 
 
 [4]
-File: crane_truck.eps Graphic file (type eps)
- <crane_truck.eps>
-File: crane_crawler.eps Graphic file (type eps)
- <crane_crawler.eps>
-File: crane_floating.eps Graphic file (type eps)
- <crane_floating.eps> [5]
-File: pendulum_h.eps Graphic file (type eps)
-
-<pendulum_h.eps>
-File: pendulum_r.eps Graphic file (type eps)
- <pendulum_r.eps> [6] [7]
-File: pendulum_h.eps Graphic file (type eps)
- <pendulum_h.eps> [8]
-File: pendulum_fulutamodel.eps Graphic file (type eps)
-
-<pendulum_fulutamodel.eps> [9] [10] (./text_qubeservo2.aux) ) 
+File: figs/crane_truck.eps Graphic file (type eps)
+ <figs/crane_truck.eps>
+File: figs/crane_crawler.eps Graphic file (type eps)
+ <figs/crane_crawler.eps>
+File: figs/crane_floating.eps Graphic file (type eps)
+ <figs/crane_floating.eps>
+[5]
+File: figs/pendulum_h.eps Graphic file (type eps)
+ <figs/pendulum_h.eps>
+File: figs/pendulum_r.eps Graphic file (type eps)
+ <figs/pendulum_r.eps> [6] [7]
+File: figs/pendulum_h.eps Graphic file (type eps)
+ <figs/pendulum_h.eps>
+[8]
+File: figs/pendulum_fulutamodel.eps Graphic file (type eps)
+ <figs/pendulum_fulutamodel.eps> [9] [10] (./text_qubeservo2.aux) ) 
 Here is how much of TeX's memory you used:
- 1607 strings out of 493636
- 20733 string characters out of 6150722
- 82731 words of memory out of 5000000
- 5215 multiletter control sequences out of 15000+600000
- 11435 words of font info for 54 fonts, out of 8000000 for 9000
+ 1608 strings out of 493640
+ 20618 string characters out of 6150528
+ 82363 words of memory out of 5000000
+ 5209 multiletter control sequences out of 15000+600000
+ 12829 words of font info for 54 fonts, out of 8000000 for 9000
  934 hyphenation exceptions out of 8191
- 25i,8n,29p,334b,294s stack positions out of 5000i,500n,10000p,200000b,80000s
+ 25i,8n,29p,253b,294s stack positions out of 5000i,500n,10000p,20000000b,80000s
 
-Output written on text_qubeservo2.dvi (10 pages, 9888 bytes).
+Output written on text_qubeservo2.dvi (10 pages, 9924 bytes).
