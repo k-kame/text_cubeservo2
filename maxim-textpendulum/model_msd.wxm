@@ -1,0 +1,396 @@
+/* [wxMaxima batch file version 1] [ DO NOT EDIT BY HAND! ]*/
+/* [ Created with wxMaxima version 23.05.1 ] */
+/* [wxMaxima: title   start ]
+課題：MDS系（水平）
+   [wxMaxima: title   end   ] */
+
+
+/* [wxMaxima: comment start ]
+以下のパラメーターを持つ系について，以下の問いに答えなさい．
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: input   start ] */
+A:matrix([0,-1],[6, -5]);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: input   start ] */
+B:matrix([0],[1]);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: input   start ] */
+C:matrix([0, 2]);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: section start ]
+状態方程式の導出
+   [wxMaxima: section end   ] */
+
+
+/* [wxMaxima: comment start ]
+記号問題なので別記
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: section start ]
+安定性／対角化／可制御／可観測
+   [wxMaxima: section end   ] */
+
+
+/* [wxMaxima: subsect start ]
+安定性の確認
+   [wxMaxima: subsect end   ] */
+
+
+/* [wxMaxima: comment start ]
+与系の特性方程式は，
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: input   start ] */
+D:expand(determinant(A-λ*ident(2)));
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: comment start ]
+これを解いて，固有値は，
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: input   start ] */
+EVAL:solve(D=0, λ);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: input   start ] */
+λ1:first(EVAL);λ2:second(EVAL);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: comment start ]
+全ての固有値の実部が負であるので，系は安定．
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: subsect start ]
+対角化
+   [wxMaxima: subsect end   ] */
+
+
+/* [wxMaxima: subsubsect start ]
+固有値
+   [wxMaxima: subsubsect end   ] */
+
+
+/* [wxMaxima: comment start ]
+与系の特性方程式は，
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: input   start ] */
+D:expand(determinant(A-λ*ident(2)));
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: comment start ]
+これを解いて，固有値は，
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: input   start ] */
+EVAL:solve(D=0, λ);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: input   start ] */
+λ1:first(EVAL);λ2:second(EVAL);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: subsubsect start ]
+固有ベクトル
+   [wxMaxima: subsubsect end   ] */
+
+
+/* [wxMaxima: comment start ]
+固有ベクトルの性質 A.p=p.λ より，それぞれの固有値について
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: input   start ] */
+p1:matrix([p11], [p12]);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: input   start ] */
+p2:matrix([p21], [p22]);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: comment start ]
+と定義すると，固有ベクトルの性質 A.p=p.λ より，その右辺は，それぞれの固有値について，A.p1=p1.(-3), A.p2=p2.(-1) が成立することより，
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: input   start ] */
+EVEC1:A.p1=rhs(p1*λ1);
+eq11: (lhs(EVEC1))[1,1] = rhs(EVEC1)[1,1]; 
+eq12: (lhs(EVEC1))[2,1] = rhs(EVEC1)[2,1];
+linsolve([eq11, eq12], [p11, p12]);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: comment start ]
+よって，固有ベクトル（１）は（下は上の結果にパラメータ%r1を入れて書く）
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: input   start ] */
+v1:matrix([1], [3]); 
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: input   start ] */
+EVEC2:A.p2=rhs(p2*λ2);
+eq21: (lhs(EVEC2))[1,1] = rhs(EVEC2)[1,1]; 
+eq22: (lhs(EVEC2))[2,1] = rhs(EVEC2)[2,1];
+linsolve([eq21, eq22], [p21, p22]);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: comment start ]
+よって，固有ベクトル（２）は
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: input   start ] */
+v2:matrix([1], [2]);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: comment start ]
+ここで，行列Aの対角化を考える．固有ベクトルより，変換行列Tを以下のように定義すると，
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: input   start ] */
+T:addcol(v1, v2); invert(T);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: comment start ]
+これを用いて
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: input   start ] */
+AT:invert(T).A.T;
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: input   start ] */
+BT:invert(T).B;
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: input   start ] */
+CT:C.T;
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: section start ]
+レギュレーターの設計
+   [wxMaxima: section end   ] */
+
+
+/* [wxMaxima: subsect start ]
+可制御性の確認
+   [wxMaxima: subsect end   ] */
+
+
+/* [wxMaxima: comment start ]
+可制御行列 Uc は，
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: input   start ] */
+Uc:B; Uc:addcol(Uc, A.B);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: comment start ]
+Uc のランクは，
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: input   start ] */
+rank(Uc);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: comment start ]
+と，Uc のランクは次数と一致する．よって，系は可制御．
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: comment start ]
+あるいは，行列式を計算すると，
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: input   start ] */
+determinant(Uc);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: comment start ]
+となるので，Uc は正則．よって，系は可制御．
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: subsect start ]
+レギュレーターゲインの導出
+   [wxMaxima: subsect end   ] */
+
+
+/* [wxMaxima: comment start ]
+レギュレータゲインを，
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: input   start ] */
+γ1:-1$ γ2:-2$
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: comment start ]
+と設定すると，フィードバックゲイン f は，以下のように求まる．
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: input   start ] */
+f:matrix([f1, f2]);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: input   start ] */
+CHEQ1_R:expand(determinant( s*ident(2)-(A-B.f) )=0);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: input   start ] */
+CHEQ2_R:expand((s-γ1)*(s-γ2)=0);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: input   start ] */
+EQS_R: [ coeff(lhs(CHEQ1_R),s,1)=coeff(lhs(CHEQ2_R),s,1), coeff(lhs(CHEQ1_R),s,0)=coeff(lhs(CHEQ2_R),s,0) ];
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: input   start ] */
+solve( EQS_R, [f1, f2] );
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: section start ]
+オブザーバーの設計
+   [wxMaxima: section end   ] */
+
+
+/* [wxMaxima: subsect start ]
+可観測性の確認
+   [wxMaxima: subsect end   ] */
+
+
+/* [wxMaxima: comment start ]
+可観測行列 Uo  は，
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: input   start ] */
+Uo:C; Uo:addrow(Uo, C.A);rank(Uo);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: comment start ]
+ここで，Uo のランクは，
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: input   start ] */
+rank(Uo);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: comment start ]
+と，Uc はフルランクとなる．よって，系は可観測．
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: subsect start ]
+オブザーバーゲインの導出
+   [wxMaxima: subsect end   ] */
+
+
+/* [wxMaxima: comment start ]
+オブザーバーゲインを，
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: input   start ] */
+ξ1:-1; ξ2:-2;
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: comment start ]
+と設定すると，フィードバックゲイン L は，以下のように求まる．
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: comment start ]
+双対システム
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: input   start ] */
+Ap:transpose(A); Bp:transpose(C); Cp:transpose(B);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: input   start ] */
+Fo:matrix([fo1, fo2]);
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: comment start ]
+オブザーバの計算
+   [wxMaxima: comment end   ] */
+
+
+/* [wxMaxima: input   start ] */
+CHEQ1_O:expand(determinant(s*ident(2) - (Ap - Bp.Fo)));
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: input   start ] */
+CHEQ2_O:expand((s-ξ1)*(s-ξ2));
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: input   start ] */
+EQS_O:[ coeff(CHEQ1_O,s,1)=coeff(CHEQ2_O,s,1), coeff(CHEQ1_O,s,0)=coeff(CHEQ2_O,s,0) ];
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: input   start ] */
+ratsimp(solve(EQS_O, [fo1, fo2]));
+/* [wxMaxima: input   end   ] */
+
+
+
+/* Old versions of Maxima abort on loading files that end in a comment. */
+"Created with wxMaxima 23.05.1"$
